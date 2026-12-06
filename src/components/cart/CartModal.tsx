@@ -145,7 +145,7 @@ export default function CartModal({
                                 `/product/${item?.spu.id}`,
                               new URLSearchParams(merchandiseSearchParams),
                             );
-                            const baseImage: any = item.sku.picUrl;
+                            const baseImage: any = item.sku.picUrl || item.spu?.picUrl;
 
                             return (
                               <li key={i} className="flex w-full flex-col">
