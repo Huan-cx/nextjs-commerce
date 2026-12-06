@@ -137,7 +137,7 @@ export default function CartModal({
                             const merchandiseSearchParams =
                               {} as MerchandiseSearchParams;
 
-                            item.sku.properties.forEach((property: any) => {
+                            item.sku.properties.filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
                               merchandiseSearchParams[property.name] = property.valueName;
                             })
 
@@ -149,9 +149,9 @@ export default function CartModal({
 
                             return (
                               <li key={i} className="flex w-full flex-col">
-                                <div className="flex w-full flex-row justify-between gap-2 md:gap-3 px-1 py-4">
+                                <div className="flex w-full flex-row gap-2 md:gap-3 px-1 py-4">
                                   <Link
-                                      className="z-30 flex flex-row space-x-2 md:space-x-4 min-w-0 flex-1"
+                                      className="z-30 flex flex-shrink-0"
                                     aria-label={`${item.spu.name}`}
                                     href={merchandiseUrl}
                                     onClick={finalOnClose}
@@ -172,34 +172,42 @@ export default function CartModal({
                                         }
                                       />
                                     </div>
-
-                                    <div className="flex flex-1 flex-col min-w-0 text-base">
-                                      <span
-                                          className="line-clamp-2 md:line-clamp-1 font-outfit text-sm md:text-base font-medium">
-                                        {item?.spu?.name}
-                                      </span>
-                                      {item.name !== DEFAULT_OPTION && (
-                                          <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
-                                          {Object.values(merchandiseSearchParams).join(", ")}
-                                        </p>
-                                      )}
-                                    </div>
                                   </Link>
 
-                                  <div className="flex h-12 md:h-16 flex-col justify-between items-end min-w-[80px]">
-                                    <Price
-                                        amount={item?.sku?.price}
-                                        className="flex justify-end text-right font-outfit text-sm md:text-base font-medium w-full"
-                                        currencyCode={"USD"}
-                                    />
-                                    <div className="flex items-center gap-x-1.5 md:gap-x-2">
-                                      <DeleteItemButton item={item} />
+                                  <div className="flex flex-1 flex-col min-w-0">
+                                    <div className="flex items-start justify-between gap-2">
+                                      <div className="flex-1 min-w-0 pr-2">
+                                        <Link
+                                            className="block"
+                                            aria-label={`${item.spu.name}`}
+                                            href={merchandiseUrl}
+                                            onClick={finalOnClose}
+                                        >
+                                          <span
+                                              className="line-clamp-2 font-outfit text-sm md:text-base font-medium">
+                                            {item?.spu?.name}
+                                          </span>
+                                          {item.name !== DEFAULT_OPTION && (
+                                              <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
+                                                {Object.values(merchandiseSearchParams).join(", ")}
+                                              </p>
+                                          )}
+                                        </Link>
+                                      </div>
+                                      <Price
+                                          amount={item?.sku?.price}
+                                          className="flex-shrink-0 text-right font-outfit text-sm md:text-base font-medium"
+                                          currencyCode={"USD"}
+                                      />
+                                    </div>
+                                    <div className="flex items-center justify-between mt-2">
                                       <QuantitySelector
                                           value={item.count}
                                           onChange={(newCount) => onUpdateItem(item, newCount, isGuest)}
                                           min={item.sku?.minQty > 0 ? item.sku.minQty : 1}
                                           size="sm"
                                       />
+                                      <DeleteItemButton item={item}/>
                                     </div>
                                   </div>
                                 </div>
@@ -327,9 +335,9 @@ export default function CartModal({
                             const baseImage: any = item?.sku?.picUrl;
                             return (
                               <li key={i} className="flex w-full flex-col">
-                                <div className="flex w-full flex-row justify-between gap-2 md:gap-3 px-1 py-4">
+                                <div className="flex w-full flex-row gap-2 md:gap-3 px-1 py-4">
                                   <Link
-                                      className="z-30 flex flex-row space-x-2 md:space-x-4 min-w-0 flex-1"
+                                      className="z-30 flex flex-shrink-0"
                                     aria-label={`${item?.spu?.name}`}
                                     href={merchandiseUrl}
                                     onClick={finalOnClose}
@@ -350,32 +358,42 @@ export default function CartModal({
                                         }
                                       />
                                     </div>
-                                    <div className="flex flex-1 flex-col min-w-0 text-base">
-                                      <span
-                                          className="line-clamp-2 md:line-clamp-1 font-outfit text-sm md:text-base font-medium">
-                                        {item?.spu?.name}
-                                      </span>
-                                      {item.spu.name !== DEFAULT_OPTION && (
-                                          <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
-                                            {item?.sku?.name || ""}
-                                        </p>
-                                      )}
-                                    </div>
                                   </Link>
-                                  <div className="flex h-12 md:h-16 flex-col justify-between items-end min-w-[80px]">
-                                    <Price
-                                        amount={item?.sku?.price}
-                                        className="flex justify-end text-right font-outfit text-sm md:text-base font-medium w-full"
-                                        currencyCode={"USD"}
-                                    />
-                                    <div className="flex items-center gap-x-1.5 md:gap-x-2">
-                                      <DeleteItemButton item={item} />
+
+                                  <div className="flex flex-1 flex-col min-w-0">
+                                    <div className="flex items-start justify-between gap-2">
+                                      <div className="flex-1 min-w-0 pr-2">
+                                        <Link
+                                            className="block"
+                                            aria-label={`${item?.spu?.name}`}
+                                            href={merchandiseUrl}
+                                            onClick={finalOnClose}
+                                        >
+                                          <span
+                                              className="line-clamp-2 font-outfit text-sm md:text-base font-medium">
+                                            {item?.spu?.name}
+                                          </span>
+                                          {item.spu.name !== DEFAULT_OPTION && (
+                                              <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
+                                                {item?.sku?.name || "11"}
+                                              </p>
+                                          )}
+                                        </Link>
+                                      </div>
+                                      <Price
+                                          amount={item?.sku?.price}
+                                          className="flex-shrink-0 text-right font-outfit text-sm md:text-base font-medium"
+                                          currencyCode={"USD"}
+                                      />
+                                    </div>
+                                    <div className="flex items-center justify-between mt-2">
                                       <QuantitySelector
                                           value={item.count}
                                           onChange={(newCount) => onUpdateItem(item, newCount, isGuest)}
                                           min={item.sku?.minQty > 0 ? item.sku.minQty : 1}
                                           size="sm"
                                       />
+                                      <DeleteItemButton item={item}/>
                                     </div>
                                   </div>
                                 </div>
