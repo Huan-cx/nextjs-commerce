@@ -109,7 +109,7 @@ export default function CartItemAccordion({
                           </span>
                           {item?.sku?.properties && item?.sku?.properties.length > 0 && (
                             <p className="text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400">
-                              {item?.sku?.properties.map(prop => prop.valueName).join(', ')}
+                                {item?.sku?.properties.filter((property: any) => property.propertyId !== 0).map(prop => prop.valueName).join(', ')}
                             </p>
                           )}
                         </div>

@@ -90,7 +90,7 @@ const CartItemCard = ({
               </span>
                 {item?.sku?.properties && item?.sku?.properties.length > 0 && (
                     <p className="text-xs text-neutral-500 dark:text-neutral-400 line-clamp-1">
-                      {item.sku.properties.map((prop: any) => prop.valueName).join(", ")}
+                        {item.sku.properties.filter((property: any) => property.propertyId !== 0).map((prop: any) => prop.valueName).join(", ")}
                     </p>
                 )}
               </div>
@@ -185,7 +185,7 @@ const CartItemCard = ({
               </h3>
               {item?.sku?.properties && item?.sku?.properties.length > 0 && (
                   <p className="text-sm text-neutral-500 dark:text-neutral-400">
-                    {item.sku.properties.map((prop: any) => prop.valueName).join(", ")}
+                      {item.sku.properties.filter((property: any) => property.propertyId !== 0).map((prop: any) => prop.valueName).join(", ")}
                   </p>
               )}
               <span className="text-sm font-medium text-neutral-700 dark:text-neutral-300">

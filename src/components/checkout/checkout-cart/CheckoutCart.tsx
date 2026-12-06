@@ -70,7 +70,7 @@ export default function CheckoutCart({
                           </h1>
                           {item?.sku?.properties && item?.sku?.properties.length > 0 && (
                               <p className="text-sm font-normal text-neutral-500 dark:text-neutral-400">
-                                {item.sku.properties.map((prop: any) => prop.valueName).join(', ')}
+                                {item.sku.properties.filter((property: any) => property.propertyId !== 0).map((prop: any) => prop.valueName).join(', ')}
                               </p>
                           )}
                           <span className="font-normal text-black dark:text-white">
