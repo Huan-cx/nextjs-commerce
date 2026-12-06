@@ -14,7 +14,7 @@ const FooterMenuItem = ({ item }: { item: ThemeOptions }) => {
   );
 
   // 优先使用翻译的slug，否则使用默认的slug或title作为URL
-  const slug = translation?.slug || item?.slug || item?.title;
+  const slug = item?.slug || item?.title;
   const url = `/${slug}`;
 
   // 优先使用翻译的标题，否则使用默认的title
@@ -28,7 +28,7 @@ const FooterMenuItem = ({ item }: { item: ThemeOptions }) => {
         className="block px-0 py-1 md:p-2 text-nowrap text-sm underline-offset-4 text-selected-black dark:text-neutral-300 hover:text-black hover:underline md:inline-block dark:hover:text-neutral-300"
           href={url}
       >
-        {displayTitle}
+        {displayTitle} {slug}
       </Link>
     </li>
   );
@@ -45,6 +45,7 @@ export default function FooterMenu({
   // const channels = typeof firstTranslation?.options === 'string'
   //   ? safeParse(firstTranslation.options)
   //   : firstTranslation?.options;
+  
   return (
     <div className="flex justify-between gap-x-8 lg:gap-x-[50px]">
       {/* Render columns 1 */}
