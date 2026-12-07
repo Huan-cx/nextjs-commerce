@@ -1,36 +1,28 @@
 "use client";
 import clsx from "clsx";
-import { useDisclosure } from "@heroui/react";
-import { AnimatePresence, motion } from "framer-motion";
-import {
-  Drawer,
-  DrawerBody,
-  DrawerContent,
-  DrawerFooter,
-  DrawerHeader,
-} from "@heroui/drawer";
-import { ShoppingCartIcon } from "@heroicons/react/24/outline";
-import { DEFAULT_OPTION } from "@/utils/constants";
-import { useAppSelector } from "@/store/hooks";
+import {useDisclosure} from "@heroui/react";
+import {AnimatePresence, motion} from "framer-motion";
+import {Drawer, DrawerBody, DrawerContent, DrawerFooter, DrawerHeader,} from "@heroui/drawer";
+import {ShoppingCartIcon} from "@heroicons/react/24/outline";
+import {DEFAULT_OPTION} from "@/utils/constants";
+import {useAppSelector} from "@/store/hooks";
 import OpenCart from "./OpenCart";
-import { Price } from "../theme/ui/Price";
+import {Price, PriceWrapper} from '@/components/theme/ui/Price';
 import CloseCart from "../common/icons/cart/CloseCart";
-import { DeleteItemButton } from "../common/icons/cart/DeleteItemButton";
-import { EditItemQuantityButton } from "../common/icons/cart/EditItemQuantityButton";
-import { useCartDetail } from "@utils/hooks/useCartDetail";
+import {DeleteItemButton} from "../common/icons/cart/DeleteItemButton";
+import {useCartDetail} from "@utils/hooks/useCartDetail";
+import {useCart} from "@utils/hooks/useAddToCart";
+import {useAuthStatus} from "@utils/hooks/useAuthStatus";
 import Image from "next/image";
-import { NOT_IMAGE } from "@utils/constants";
-import { isObject } from "@utils/type-guards";
-import LoadingDots from "@components/common/icons/LoadingDots";
-import { useFormStatus } from "react-dom";
-import { redirectToCheckout } from "@/utils/actions";
-import { EMAIL, getLocalStorage } from "@/store/local-storage";
-import Link from "next/link";
-import { createUrl, isCheckout, safeParse } from "@utils/helper";
-import { useMediaQuery } from "@utils/hooks/useMediaQueryHook";
-import { useBodyScrollLock } from "@utils/hooks/useBodyScrollLock";
-import { useSyncExternalStore } from "react";
-import { useAddressesFromApi } from "@utils/hooks/getAddress";
+import {NOT_IMAGE} from "@utils/constants";
+import Link from "@/components/common/Link";
+import {useMediaQuery} from "@utils/hooks/useMediaQueryHook";
+import {useBodyScrollLock} from "@utils/hooks/useBodyScrollLock";
+import {useSyncExternalStore} from "react";
+import {createUrl} from "@/utils/helper";
+import {useTranslations} from "next-intl";
+import {useRouter} from "next/navigation";
+import {QuantitySelector} from "@/components/common/QuantitySelector";
 
 type MerchandiseSearchParams = {
   [key: string]: string;
@@ -48,6 +40,7 @@ export default function CartModal({
   onClose?: () => void;
   isOpen?: boolean;
 }) {
+  const t = useTranslations("cart");
   const {
     isOpen: internalIsOpen,
     onOpen: internalOnOpen,
@@ -58,23 +51,26 @@ export default function CartModal({
   const finalIsOpen = isControlled ? isOpen : internalIsOpen;
   const finalOnOpen = isControlled ? onOpen : internalOnOpen;
   const finalOnClose = isControlled ? onClose : internalOnClose;
-
   const { isLoading } = useCartDetail();
+  const {onUpdateItem} = useCart();
+  const {isGuest} = useAuthStatus();
+  const router = useRouter();
+  const {isAuthenticated} = useAppSelector((state) => state.user);
+  // const email = useAppSelector((state) => state.checkout.email);
   const cartDetail = useAppSelector((state) => state.cartDetail);
-  const { billingAddress } = useAddressesFromApi(false);
-  const cart = Array.isArray(cartDetail?.cart?.items?.edges)
-    ? cartDetail?.cart?.items?.edges
+  const cart = Array.isArray(cartDetail?.cart?.items)
+      ? cartDetail?.cart?.items
     : [];
-  const cartObj: any = cartDetail?.cart ?? {};
+  const grandTotal = cart.reduce((total: number, item: any) => {
+    return total + item.count * item.sku.price;
+  }, 0);
   const isDesktop = useMediaQuery("(min-width: 1024px)");
   const mounted = useSyncExternalStore(
     () => () => { },
     () => true,
     () => false,
   );
-
   useBodyScrollLock(finalIsOpen && !isDesktop);
-
   const handleOpenChange = (open: boolean) => {
     if (!open) {
       finalOnClose?.();
@@ -114,7 +110,7 @@ export default function CartModal({
               <>
                 <DrawerHeader className="flex flex-col gap-1">
                   <div className="flex items-center justify-between">
-                    <p className="text-lg font-semibold">My Cart</p>
+                    <p className="text-lg font-semibold">{t("title")}</p>
                     <button
                       aria-label="Close cart"
                       className="cursor-pointer"
@@ -130,7 +126,7 @@ export default function CartModal({
                     <div className="mt-20 flex w-full flex-col items-center justify-center overflow-hidden">
                       <ShoppingCartIcon className="h-16" />
                       <p className="mt-6 text-center text-2xl font-bold">
-                        Your cart is empty.
+                        {t("empty")}
                       </p>
                     </div>
                   ) : (
@@ -140,74 +136,82 @@ export default function CartModal({
                           cart?.map((item: any, i: number) => {
                             const merchandiseSearchParams =
                               {} as MerchandiseSearchParams;
+
+                              (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                                  // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                                  merchandiseSearchParams[property.propertyName] = String(property.valueId);
+                            })
+
                             const merchandiseUrl = createUrl(
-                              `/product/${item?.node.productUrlKey}`,
+                                `/product/${item?.spu.id}`,
                               new URLSearchParams(merchandiseSearchParams),
                             );
-                            const baseImage: any = safeParse(
-                              item?.node?.baseImage,
-                            );
+                            const baseImage: any = item.sku.picUrl || item.spu?.picUrl;
 
                             return (
                               <li key={i} className="flex w-full flex-col">
-                                <div className="flex w-full flex-row justify-between gap-3 px-1 py-4">
+                                <div className="flex w-full flex-row gap-2 md:gap-3 px-1 py-4">
                                   <Link
-                                    className="z-30 flex flex-row space-x-4"
-                                    aria-label={`${item?.node?.name}`}
+                                      className="z-30 flex flex-shrink-0"
+                                    aria-label={`${item.spu.name}`}
                                     href={merchandiseUrl}
                                     onClick={finalOnClose}
                                   >
-                                    <div className="relative h-16 w-16 cursor-pointer overflow-hidden rounded-md border border-neutral-300 bg-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800">
+                                    <div
+                                        className="relative h-12 w-12 md:h-16 md:w-16 flex-shrink-0 cursor-pointer overflow-hidden rounded-md border border-neutral-300 bg-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800">
                                       <Image
                                         alt={
-                                          item?.node?.baseImage ||
-                                          item?.product?.name
+                                            item?.sku?.picUrl ||
+                                            item?.spu?.name
                                         }
                                         className="h-full w-full object-cover"
-                                        height={64}
-                                        src={baseImage?.small_image_url || ""}
-                                        width={74}
+                                        height={48}
+                                        src={baseImage || NOT_IMAGE}
+                                        width={48}
                                         onError={(e) =>
                                           (e.currentTarget.src = NOT_IMAGE)
                                         }
                                       />
                                     </div>
-
-                                    <div className="flex flex-1 flex-col text-base">
-                                      <span className="line-clamp-1 font-outfit text-base font-medium">
-                                        {item?.node?.name}
-                                      </span>
-                                      {item.name !== DEFAULT_OPTION && (
-                                        <p className="text-sm lowercase line-clamp-1 text-black dark:text-neutral-400">
-                                          {item?.node?.sku}
-                                        </p>
-                                      )}
-                                    </div>
                                   </Link>
 
-                                  <div className="flex h-16 flex-col justify-between">
-                                    <Price
-                                      amount={item?.node?.price}
-                                      className="flex justify-end space-y-2 text-right font-outfit text-base font-medium"
-                                      currencyCode={"USD"}
-                                    />
-                                    <div className="flex items-center gap-x-2">
-                                      <DeleteItemButton item={item} />
-                                      <div className="ml-auto flex h-9 flex-row items-center rounded-full border border-neutral-200 dark:border-neutral-700">
-                                        <EditItemQuantityButton
-                                          item={item}
-                                          type="minus"
-                                        />
-                                        <p className="w-6 text-center">
-                                          <span className="w-full text-sm">
-                                            {item?.node?.quantity}
+                                  <div className="flex flex-1 flex-col min-w-0">
+                                    <div className="flex items-start justify-between gap-2">
+                                      <div className="flex-1 min-w-0 pr-2">
+                                        <Link
+                                            className="block"
+                                            aria-label={`${item.spu.name}`}
+                                            href={merchandiseUrl}
+                                            onClick={finalOnClose}
+                                        >
+                                          <span
+                                              className="line-clamp-2 font-outfit text-sm md:text-base font-medium">
+                                            {item?.spu?.name}
                                           </span>
-                                        </p>
-                                        <EditItemQuantityButton
-                                          item={item}
-                                          type="plus"
-                                        />
+                                          {item.name !== DEFAULT_OPTION && (
+                                              <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
+                                                  {(item.sku.properties || [])
+                                                      .filter((property: any) => property.propertyId !== 0)
+                                                      .map((property: any) => property.valueName)
+                                                      .join(", ")}
+                                              </p>
+                                          )}
+                                        </Link>
                                       </div>
+                                      <Price
+                                          amount={item?.sku?.price}
+                                          className="flex-shrink-0 text-right font-outfit text-sm md:text-base font-medium"
+                                          currencyCode={"USD"}
+                                      />
+                                    </div>
+                                    <div className="flex items-center justify-between mt-2">
+                                      <QuantitySelector
+                                          value={item.count}
+                                          onChange={(newCount) => onUpdateItem(item, newCount, isGuest)}
+                                          min={item.sku?.minQty > 0 ? item.sku.minQty : 1}
+                                          size="sm"
+                                      />
+                                      <DeleteItemButton item={item}/>
                                     </div>
                                   </div>
                                 </div>
@@ -217,44 +221,34 @@ export default function CartModal({
                       </ul>
 
                       <div className="border-0 border-t border-solid border-neutral-200 dark:border-dark-grey py-4 text-sm text-neutral-500 dark:text-neutral-400">
-                        {(cartDetail as any)?.cart?.taxAmount > 0 && (
-                          <div className="mb-3 flex items-center justify-between">
+                        <PriceWrapper>
+                          <div className="mb-3 flex items-center justify-between pb-1">
                             <p className="text-base font-normal text-black/[60%] dark:text-white">
-                              Taxes
+                              {t("total")}
                             </p>
                             <Price
-                              amount={(cartDetail as any)?.cart?.taxAmount}
-                              className="text-right text-base font-medium text-black dark:text-white"
-                              currencyCode={"USD"}
+                                amount={grandTotal}
+                                className="text-right text-base font-medium text-black dark:text-white"
+                                currencyCode={"USD"}
                             />
                           </div>
-                        )}
-                        <div className="mb-3 flex items-center justify-between pb-1">
-                          <p className="text-base font-normal text-black/[60%] dark:text-white">
-                            Total
-                          </p>
-                          <Price
-                            amount={(cartDetail as any)?.cart?.grandTotal}
-                            className="text-right text-base font-medium text-black dark:text-white"
-                            currencyCode={"USD"}
-                          />
-                        </div>
+                        </PriceWrapper>
                       </div>
 
-                      <form action={redirectToCheckout}>
-                        <CheckoutButton
-                          cartDetails={cartObj?.items?.edges ?? []}
-                          isGuest={cartObj?.isGuest}
-                          isEmail={
-                            cartObj?.customerEmail ?? getLocalStorage(EMAIL)
-                          }
-                          isSelectShipping={
-                            cartObj?.selectedShippingRate != null
-                          }
-                          isSeclectAddress={isObject(billingAddress)}
-                          isSelectPayment={cartObj?.paymentMethod != null}
-                        />
-                      </form>
+                      <button
+                          type="button"
+                          className="block w-full rounded-full bg-green-600 p-3 text-center text-sm font-medium text-white opacity-90 hover:opacity-100 cursor-pointer"
+                          onClick={() => {
+                            finalOnClose?.();
+                            if (!isAuthenticated) {
+                              router.push("/customer/login?callbackUrl=/rfqs/create");
+                            } else {
+                              router.push("/rfqs/create");
+                            }
+                          }}
+                      >
+                        {t("createRfq")}
+                      </button>
                     </div>
                   )}
                 </DrawerBody>
@@ -304,7 +298,7 @@ export default function CartModal({
                         isDesktop ? "text-lg" : "text-xl",
                       )}
                     >
-                      My Cart
+                      {t("title")}
                     </p>
                     {isDesktop && (
                       <button
@@ -328,7 +322,7 @@ export default function CartModal({
                     <div className="mt-20 flex w-full flex-col items-center justify-center overflow-hidden">
                       <ShoppingCartIcon className="h-16" />
                       <p className="mt-6 text-center text-2xl font-bold">
-                        Your cart is empty.
+                        {t("empty")}
                       </p>
                     </div>
                   ) : (
@@ -338,77 +332,76 @@ export default function CartModal({
                           cart?.map((item: any, i: number) => {
                             const merchandiseSearchParams =
                               {} as MerchandiseSearchParams;
+                              (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                                  // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                                  merchandiseSearchParams[property.propertyName] = String(property.valueId);
+                              })
                             const merchandiseUrl = createUrl(
-                              `/product/${item?.node.productUrlKey}`,
+                                `/product/${item?.spu.id}`,
                               new URLSearchParams(merchandiseSearchParams),
                             );
-                            const baseImage: any = safeParse(
-                              item?.node?.baseImage,
-                            );
-
+                            const baseImage: any = item?.sku?.picUrl;
                             return (
                               <li key={i} className="flex w-full flex-col">
-                                <div
-                                  className={clsx(
-                                    "flex w-full flex-row justify-between py-4 px-1",
-                                    isDesktop ? "gap-3" : "gap-1 xxs:gap-3",
-                                  )}
-                                >
+                                <div className="flex w-full flex-row gap-2 md:gap-3 px-1 py-4">
                                   <Link
-                                    className="z-30 flex flex-row space-x-4"
-                                    aria-label={`${item?.node?.name}`}
+                                      className="z-30 flex flex-shrink-0"
+                                    aria-label={`${item?.spu?.name}`}
                                     href={merchandiseUrl}
                                     onClick={finalOnClose}
                                   >
-                                    <div className="relative h-16 w-16 cursor-pointer overflow-hidden rounded-md border border-neutral-300 bg-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800">
+                                    <div
+                                        className="relative h-12 w-12 md:h-16 md:w-16 flex-shrink-0 cursor-pointer overflow-hidden rounded-md border border-neutral-300 bg-neutral-300 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800">
                                       <Image
                                         alt={
-                                          item?.node?.baseImage ||
-                                          item?.product?.name
+                                            item?.sku?.picUrl ||
+                                            item?.spu?.name
                                         }
                                         className="h-full w-full object-cover"
-                                        height={64}
-                                        src={baseImage?.small_image_url || ""}
-                                        width={74}
+                                        height={48}
+                                        src={baseImage || NOT_IMAGE}
+                                        width={48}
                                         onError={(e) =>
                                           (e.currentTarget.src = NOT_IMAGE)
                                         }
                                       />
                                     </div>
-                                    <div className="flex flex-1 flex-col text-base">
-                                      <span className="line-clamp-1 font-outfit text-base font-medium">
-                                        {item?.node?.name}
-                                      </span>
-                                      {item.name !== DEFAULT_OPTION && (
-                                        <p className="text-sm lowercase line-clamp-1 text-black dark:text-neutral-400">
-                                          {item?.node?.sku}
-                                        </p>
-                                      )}
-                                    </div>
                                   </Link>
-                                  <div className="flex h-16 flex-col justify-between">
-                                    <Price
-                                      amount={item?.node?.price}
-                                      className="flex justify-end space-y-2 text-right font-outfit text-base font-medium"
-                                      currencyCode={"USD"}
-                                    />
-                                    <div className="flex items-center gap-x-2">
-                                      <DeleteItemButton item={item} />
-                                      <div className="ml-auto flex h-9 flex-row items-center rounded-full border border-neutral-200 dark:border-neutral-700">
-                                        <EditItemQuantityButton
-                                          item={item}
-                                          type="minus"
-                                        />
-                                        <p className="w-6 text-center">
-                                          <span className="w-full text-sm">
-                                            {item?.node?.quantity}
+
+                                  <div className="flex flex-1 flex-col min-w-0">
+                                    <div className="flex items-start justify-between gap-2">
+                                      <div className="flex-1 min-w-0 pr-2">
+                                        <Link
+                                            className="block"
+                                            aria-label={`${item?.spu?.name}`}
+                                            href={merchandiseUrl}
+                                            onClick={finalOnClose}
+                                        >
+                                          <span
+                                              className="line-clamp-2 font-outfit text-sm md:text-base font-medium">
+                                            {item?.spu?.name}
                                           </span>
-                                        </p>
-                                        <EditItemQuantityButton
-                                          item={item}
-                                          type="plus"
-                                        />
+                                          {item.spu.name !== DEFAULT_OPTION && (
+                                              <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
+                                                {item?.sku?.name || "11"}
+                                              </p>
+                                          )}
+                                        </Link>
                                       </div>
+                                      <Price
+                                          amount={item?.sku?.price}
+                                          className="flex-shrink-0 text-right font-outfit text-sm md:text-base font-medium"
+                                          currencyCode={"USD"}
+                                      />
+                                    </div>
+                                    <div className="flex items-center justify-between mt-2">
+                                      <QuantitySelector
+                                          value={item.count}
+                                          onChange={(newCount) => onUpdateItem(item, newCount, isGuest)}
+                                          min={item.sku?.minQty > 0 ? item.sku.minQty : 1}
+                                          size="sm"
+                                      />
+                                      <DeleteItemButton item={item}/>
                                     </div>
                                   </div>
                                 </div>
@@ -418,43 +411,33 @@ export default function CartModal({
                       </ul>
 
                       <div className="border-0 border-t border-solid border-neutral-200 dark:border-dark-grey py-4 text-sm text-neutral-500 dark:text-neutral-400">
-                        {(cartDetail as any)?.cart?.taxAmount > 0 && (
-                          <div className="mb-3 flex items-center justify-between">
+                        <PriceWrapper>
+                          <div className="mb-3 flex items-center justify-between pb-1">
                             <p className="text-base font-normal text-black/[60%] dark:text-white">
-                              Taxes
+                              {t("total")}
                             </p>
                             <Price
-                              amount={(cartDetail as any)?.cart?.taxAmount}
-                              className="text-right text-base font-medium text-black dark:text-white"
-                              currencyCode={"USD"}
+                                amount={String(grandTotal / 100)}
+                                className="text-right text-base font-medium text-black dark:text-white"
+                                currencyCode={"USD"}
                             />
                           </div>
-                        )}
-                        <div className="mb-3 flex items-center justify-between pb-1">
-                          <p className="text-base font-normal text-black/[60%] dark:text-white">
-                            Total
-                          </p>
-                          <Price
-                            amount={(cartDetail as any)?.cart?.grandTotal}
-                            className="text-right text-base font-medium text-black dark:text-white"
-                            currencyCode={"USD"}
-                          />
-                        </div>
+                        </PriceWrapper>
 
-                        <form action={redirectToCheckout}>
-                          <CheckoutButton
-                            cartDetails={cartObj?.items?.edges ?? []}
-                            isGuest={cartObj?.isGuest}
-                            isEmail={
-                              cartObj?.customerEmail ?? getLocalStorage(EMAIL)
-                            }
-                            isSelectShipping={
-                              cartObj?.selectedShippingRate != null
-                            }
-                            isSeclectAddress={isObject(billingAddress)}
-                            isSelectPayment={cartObj?.paymentMethod != null}
-                          />
-                        </form>
+                        <button
+                            type="button"
+                            className="block w-full rounded-full bg-green-600 p-3 text-center text-sm font-medium text-white opacity-90 hover:opacity-100 cursor-pointer"
+                            onClick={() => {
+                              finalOnClose?.();
+                              if (!isAuthenticated) {
+                                router.push("/customer/login?callbackUrl=/rfqs/create");
+                              } else {
+                                router.push("/rfqs/create");
+                              }
+                            }}
+                        >
+                          {t("createRfq")}
+                        </button>
                       </div>
                     </div>
                   )}
@@ -466,52 +449,6 @@ export default function CartModal({
           )}
         </AnimatePresence>
       )}
-    </>
-  );
-}
-
-function CheckoutButton({
-  cartDetails,
-  isGuest,
-  isEmail,
-  isSeclectAddress,
-  isSelectShipping,
-  isSelectPayment,
-}: {
-  cartDetails: Array<any>;
-  isGuest: boolean;
-  isEmail: string;
-  isSeclectAddress: boolean;
-  isSelectShipping: boolean;
-  isSelectPayment: boolean;
-}) {
-  const { pending } = useFormStatus();
-  const email = isEmail;
-
-  return (
-    <>
-      <input
-        name="url"
-        type="hidden"
-        value={isCheckout(
-          cartDetails,
-          isGuest,
-          email,
-          isSeclectAddress,
-          isSelectShipping,
-          isSelectPayment,
-        )}
-      />
-      <button
-        className={clsx(
-          "block w-full rounded-full bg-blue-600 p-3 text-center text-sm font-medium text-white opacity-90 hover:opacity-100",
-          pending ? "cursor-wait" : "cursor-pointer",
-        )}
-        disabled={pending}
-        type="submit"
-      >
-        {pending ? <LoadingDots className="bg-white" /> : "Proceed to Checkout"}
-      </button>
     </>
   );
 }
