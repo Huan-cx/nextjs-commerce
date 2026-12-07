@@ -1,7 +1,7 @@
 "use client";
 
 import {createUrl, getValidTitle} from "@/utils/helper";
-import {usePathname, useRouter, useSearchParams} from "next/navigation";
+import {usePathname, useSearchParams} from "next/navigation";
 import clsx from "clsx";
 import {motion} from "framer-motion";
 
@@ -31,7 +31,6 @@ export function VariantSelector({
   variants: VariantAttribute[];
   setUserInteracted?: React.Dispatch<React.SetStateAction<boolean>>;
 }) {
-  const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
@@ -44,16 +43,19 @@ export function VariantSelector({
   ) => {
     if (!isValid) return;
 
-    const nextParams = new URLSearchParams(searchParams.toString());
+    // 以地址栏为唯一数据源，避免连续点击时 hook 中的 searchParams 尚未同步导致选择丢失
+    const nextParams = new URLSearchParams(window.location.search);
 
-    if (searchParams.get(attributeCode) === String(optionId)) {
+    if (nextParams.get(attributeCode) === String(optionId)) {
       nextParams.delete(attributeCode);
     } else {
       nextParams.set(attributeCode, String(optionId));
     }
 
     const optionUrl = createUrl(pathname, nextParams);
-    router.replace(optionUrl, {scroll: false});
+    // 使用原生 History API 更新地址栏：保留可分享/可回填的 URL，
+    // 同时避免 router.replace 触发 RSC 导航与整页重新渲染。
+    window.history.replaceState(null, "", optionUrl);
     setUserInteracted?.(true);
   };
 

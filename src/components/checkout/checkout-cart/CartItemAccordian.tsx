@@ -78,6 +78,10 @@ export default function CartItemAccordion({
             <ul className="flex-grow overflow-y-auto max-h-[300px] py-4 pr-2 -mr-2" style={{ scrollbarWidth: 'thin' }}>
               {cart?.map((item: CartItem, i: number) => {
                 const merchandiseSearchParams = {} as MerchandiseSearchParams;
+                  (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                      // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                      merchandiseSearchParams[property.propertyName] = String(property.valueId);
+                  });
                 const merchandiseUrl = createUrl(
                     `/product/${item?.spu?.id}`,
                                 new URLSearchParams(merchandiseSearchParams)

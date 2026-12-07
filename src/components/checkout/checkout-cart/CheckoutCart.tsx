@@ -38,6 +38,10 @@ export default function CheckoutCart({
           <ul className="m-0 flex max-h-[calc(100dvh-292px)] flex-col gap-y-6 overflow-y-auto px-4 py-6 scrollbar-thin scrollbar-track-transparent scrollbar-thumb-gray-500 dark:scrollbar-thumb-neutral-300 lg:h-[calc(100dvh-124px)] lg:overflow-hidden lg:overflow-y-auto">
             {cart.map((item: CartItem, i: number) => {
               const merchandiseSearchParams = {} as MerchandiseSearchParams;
+                (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                    // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                    merchandiseSearchParams[property.propertyName] = String(property.valueId);
+                });
               const merchandiseUrl = createUrl(
                   `/product/${item?.spu?.id}`,
                   new URLSearchParams(merchandiseSearchParams)

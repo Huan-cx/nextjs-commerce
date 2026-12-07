@@ -82,7 +82,8 @@ export default async function ProductPage({
     {name: product?.name || "Product", url: `${BASE_URL}/${locale}/product/${fullPath}`},
   ]);
 
-  const VariantImages = product?.sliderPicUrls;
+  // 轮播图去重，避免同一张图片重复出现在图集中
+  const VariantImages = Array.from(new Set(product?.sliderPicUrls ?? []));
   // 取第一个 SKU 的价格作为 view_item 的 price
   const defaultSkuPrice = product?.skus?.[0]?.price;
   return (
@@ -111,7 +112,7 @@ export default async function ProductPage({
                 type="application/ld+json"
             />
         )}
-        <ProductGalleryProvider product={product as Spu} sliderPicUrls={VariantImages || []}>
+        <ProductGalleryProvider product={product as Spu} sliderPicUrls={VariantImages}>
           <div
               className="flex flex-col gap-y-4 rounded-lg pb-0 pt-4 sm:gap-y-6 md:py-7.5 lg:flex-row w-full max-w-screen-2xl mx-auto px-4 xss:px-7.5 lg:gap-8">
             <div className="h-full w-full max-w-[885px] max-1366:max-w-[650px] max-lg:max-w-full">

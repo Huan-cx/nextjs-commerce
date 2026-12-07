@@ -137,8 +137,9 @@ export default function CartModal({
                             const merchandiseSearchParams =
                               {} as MerchandiseSearchParams;
 
-                            item.sku.properties.filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
-                              merchandiseSearchParams[property.name] = property.valueName;
+                              (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                                  // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                                  merchandiseSearchParams[property.propertyName] = String(property.valueId);
                             })
 
                             const merchandiseUrl = createUrl(
@@ -189,7 +190,10 @@ export default function CartModal({
                                           </span>
                                           {item.name !== DEFAULT_OPTION && (
                                               <p className="text-xs md:text-sm lowercase line-clamp-1 text-neutral-500 dark:text-neutral-400 mt-0.5">
-                                                {Object.values(merchandiseSearchParams).join(", ")}
+                                                  {(item.sku.properties || [])
+                                                      .filter((property: any) => property.propertyId !== 0)
+                                                      .map((property: any) => property.valueName)
+                                                      .join(", ")}
                                               </p>
                                           )}
                                         </Link>
@@ -328,6 +332,10 @@ export default function CartModal({
                           cart?.map((item: any, i: number) => {
                             const merchandiseSearchParams =
                               {} as MerchandiseSearchParams;
+                              (item.sku.properties || []).filter((property: any) => property.propertyId !== 0).forEach((property: any) => {
+                                  // 与变体选择器保持一致：属性编码 -> 属性值 ID，回填时可精确选中
+                                  merchandiseSearchParams[property.propertyName] = String(property.valueId);
+                              })
                             const merchandiseUrl = createUrl(
                                 `/product/${item?.spu.id}`,
                               new URLSearchParams(merchandiseSearchParams),
