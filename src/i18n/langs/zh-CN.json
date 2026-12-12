@@ -410,8 +410,8 @@
       "viewQuotation": "查看报价"
     },
     "inquiry": {
-      "title": "大宗采购询价",
-      "subtitle": "填写您的联系方式与采购需求，专属顾问将在2小时内联系您并出具源头厂货报价单。",
+      "title": "需求询价",
+      "subtitle": "填写您的联系方式与采购需求，专属顾问将尽快联系您并出具源头厂货报价单。",
       "email": "邮箱",
       "emailPlaceholder": "请输入您的邮箱地址",
       "emailRequired": "请输入邮箱地址",
@@ -585,8 +585,9 @@
     "categories": "分类",
     "home": "首页",
     "products": "产品",
-    "wholesale": "大宗专区",
+    "wholesale": "需求询价",
     "projects": "工程案例",
+    "aboutUs": "关于我们",
     "selectCategory": "选择左侧分类查看详细产品",
     "bulkPurchase": "工程大宗采购",
     "bulkQuote": "大宗工程批量询价",

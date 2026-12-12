@@ -410,8 +410,8 @@
       "viewQuotation": "View Quotation"
     },
     "inquiry": {
-      "title": "Bulk Purchase Inquiry",
-      "subtitle": "Fill in your contact and purchasing requirements, and a dedicated consultant will reach out within 2 hours with a factory-direct quotation.",
+      "title": "Request Quote",
+      "subtitle": "Fill in your contact and purchasing requirements, and a dedicated consultant will reach out shortly with a factory-direct quotation.",
       "email": "Email",
       "emailPlaceholder": "Enter your email address",
       "emailRequired": "Please enter your email address",
@@ -585,8 +585,9 @@
     "categories": "Categories",
     "home": "Home",
     "products": "Products",
-    "wholesale": "Wholesale",
+    "wholesale": "Request Quote",
     "projects": "Projects",
+    "aboutUs": "About Us",
     "selectCategory": "Select a category to view products",
     "bulkPurchase": "Bulk Engineering Purchase",
     "bulkQuote": "Bulk Engineering Quote",

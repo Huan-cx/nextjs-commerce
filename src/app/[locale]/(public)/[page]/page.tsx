@@ -47,31 +47,34 @@ export async function generateMetadata({
 export default async function Page({
                                      params,
                                    }: {
-  params: Promise<{ page: string }>;
+  params: Promise<{ page: string; locale: string }>;
 }) {
-  const {page: pageParams} = await params;
+  const {page: pageParams, locale} = await params;
   const page = await getPageContent(pageParams);
   if (!page) return notFound();
 
-  // 异步增加浏览量（不等待结果）
+  const translation = page?.translations?.find(
+      (t: any) => t.locale === locale
+  );
   incrementArticleView({id: page.id}).catch(console.error);
-  
-  const pageData = page;
+
+  const displayTitle = translation?.title || page?.metaTitle || page?.title;
+  const displayContent = translation?.content || page?.content;
 
   return (
       <div className="my-4 flex flex-col justify-between p-4">
         <div className="flex flex-col gap-4 mx-auto">
-          <h1 className="text-2xl md:text-3xl font-bold">{pageData?.metaTitle || pageData?.title}</h1>
-          {pageData?.picUrl && (
+          <h1 className="text-2xl md:text-3xl font-bold">{displayTitle}</h1>
+          {page?.picUrl && (
               <Image
-                  src={pageData.picUrl}
-                  alt={pageData.title}
+                  src={page.picUrl}
+                  alt={displayTitle}
                   className="w-full h-auto rounded-lg mb-4"
                   width={800}
                   height={400}
               />
           )}
-          <Prose className="mb-8" html={pageData?.content}/>
+          <Prose className="mb-8" html={displayContent}/>
           <p className="text-sm italic">
             {`This document was last updated on ${page.createTime}.`}
           </p>

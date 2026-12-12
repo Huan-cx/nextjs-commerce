@@ -13,7 +13,7 @@ const FooterMenuItem = ({ item }: { item: ThemeOptions }) => {
       (t: any) => t.locale === locale
   );
 
-  // 优先使用翻译的slug，否则使用默认的slug或title作为URL
+  // 永远优先使用默认slug，否则使用title作为URL
   const slug = item?.slug || item?.title;
   const url = `/${slug}`;
 
@@ -28,7 +28,7 @@ const FooterMenuItem = ({ item }: { item: ThemeOptions }) => {
         className="block px-0 py-1 md:p-2 text-nowrap text-sm underline-offset-4 text-selected-black dark:text-neutral-300 hover:text-black hover:underline md:inline-block dark:hover:text-neutral-300"
           href={url}
       >
-        {displayTitle} {slug}
+        {displayTitle}
       </Link>
     </li>
   );

@@ -406,8 +406,8 @@
       "viewQuotation": "Voir le devis"
     },
     "inquiry": {
-      "title": "Demande d'achat en gros",
-      "subtitle": "Renseignez vos coordonnées et vos besoins d'achat, un conseiller dédié vous contactera sous 2 heures avec un devis direct usine.",
+      "title": "Demande de devis",
+      "subtitle": "Renseignez vos coordonnées et vos besoins d'achat, un conseiller dédié vous contactera rapidement avec un devis direct usine.",
       "email": "E-mail",
       "emailPlaceholder": "Saisissez votre adresse e-mail",
       "emailRequired": "Veuillez saisir votre adresse e-mail",
@@ -576,8 +576,9 @@
     "categories": "Catégories",
     "home": "Accueil",
     "products": "Produits",
-    "wholesale": "Vente en gros",
+    "wholesale": "Demande de devis",
     "projects": "Projets",
+    "aboutUs": "À propos",
     "selectCategory": "Sélectionnez une catégorie pour voir les produits",
     "bulkPurchase": "Achat en gros d'ingénierie",
     "bulkQuote": "Devis en gros d'ingénierie",
