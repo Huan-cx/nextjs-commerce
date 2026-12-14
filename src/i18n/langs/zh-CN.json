@@ -1,4 +1,244 @@
 {
+  "about": {
+    "meta": {
+      "title": "关于我们 | Easy Island Supply",
+      "description": "为岛屿企业提供中国采购服务——从供应商筛选、生产验货到集货拼柜与国际运输协调，由我们的深圳团队全程跟进。"
+    },
+    "hero": {
+      "eyebrow": "Oceania Sourcing 旗下品牌",
+      "title": "从中国采购，让<em>岛屿企业</em>更省心。",
+      "lead": "我们帮助岛屿企业从中国采购所需的产品与材料——从供应商筛选、生产验货，到集货拼柜与国际运输协调。小批量、零散与一次性订单，我们同样欢迎。",
+      "leadSecondary": "我们与法属波利尼西亚的渊源，塑造了我们的工作方式。我们深知距离、运费以及岛屿配送的复杂性，都会让采购变得棘手。",
+      "ctaPrimary": "告诉我们你的需求",
+      "ctaSecondary": "了解我们的流程",
+      "tag": "深圳 → 太平洋",
+      "imageAlt": "法属波利尼西亚一座岛屿集装箱码头的航拍",
+      "captionTitle": "岛屿配送，全程规划",
+      "captionPlace": "帕皮提 · 法属波利尼西亚",
+      "coords": "17°32′S 149°34′W",
+      "stats": {
+        "roots": {
+          "label": "波利尼西亚渊源",
+          "year": "1971",
+          "value": "— 塔希提 · Pirae"
+        },
+        "office": {
+          "label": "采购办公室",
+          "value": "中国深圳"
+        },
+        "categories": {
+          "label": "产品品类",
+          "value": "从家具到机器人"
+        },
+        "markets": {
+          "label": "客户市场",
+          "value": "太平洋 · 欧洲 · 非洲 · 中东"
+        }
+      }
+    },
+    "partner": {
+      "eyebrow": "01 — 我们做什么",
+      "title": "从需求清单到<em>目的地</em>的合作伙伴。",
+      "lead1": "我们从你的需求、预算和目的地出发：匹配工厂、协调采购、跟进生产、安排验货，并把订单集中起来安排出运。",
+      "lead2": "无论是单品采购，还是整套建店或建房方案，我们的角色是把供应商与各交付环节之间的细节串联起来。",
+      "imageAlt": "深圳仓库中木箱货物的质量检验",
+      "stamp": "发运前<br></br>验货",
+      "captionLeft": "集货与验货",
+      "captionRight": "中国深圳",
+      "features": {
+        "supplier": {
+          "title": "供应商筛选",
+          "desc": "依据你的规格、数量与目标价格匹配工厂。"
+        },
+        "production": {
+          "title": "生产验货",
+          "desc": "跟进生产进度，并在货物离开中国前完成出货前检验。"
+        },
+        "shipment": {
+          "title": "集货拼柜",
+          "desc": "将多家供应商的货物合并为一次有序、协调的交付。"
+        }
+      }
+    },
+    "sourcing": {
+      "eyebrow": "02 — 我们采购什么",
+      "title": "五大品类，一套<em>协同流程</em>。",
+      "side": "从单件到整柜——小批量、多品类混合与一次性订单，都可以合并成一次计划好的发运。",
+      "cards": {
+        "furniture": {
+          "title": "家具、家电与白色家电",
+          "desc": "面向住宅、零售门店与酒店项目的产品，源自我们在零售与家居采购方面的经验。",
+          "alt": "以藤编与柚木家具布置的岛屿度假酒店室内"
+        },
+        "construction": {
+          "title": "建筑材料",
+          "desc": "从结构材料到室内饰面的整套建店与建房配套，服务住宅、酒店与岛屿项目。",
+          "alt": "热带建筑工地上堆放整齐的建筑材料"
+        },
+        "led": {
+          "title": "LED 显示屏",
+          "desc": "面向商业项目的显示屏采购，并与我们在法国的 LED 集成商伙伴协作。"
+        },
+        "casino": {
+          "title": "娱乐设备",
+          "desc": "灵活定制化的采购方案，关注产品可靠性、做工品质与每个项目的具体需求。"
+        },
+        "robotics": {
+          "title": "高科技与机器人",
+          "desc": "商用机器人与消费级高科技产品，依托我们在中国的供应商资源。"
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "03 — 我们如何工作",
+      "title": "四个阶段，从需求到<em>交付</em>。",
+      "side": "由同一个团队贯穿供应商与各交付环节的细节，你无需独自协调工厂、验货员与货代。",
+      "note": "流程用于说明工作方式；每个项目的具体需求可能有所不同。",
+      "steps": {
+        "understand": {
+          "title": "理解需求",
+          "items": [
+            "产品需求",
+            "预算与目的地"
+          ]
+        },
+        "source": {
+          "title": "寻源采购",
+          "items": [
+            "工厂匹配",
+            "项目协调"
+          ]
+        },
+        "verify": {
+          "title": "验货确认",
+          "items": [
+            "生产跟进",
+            "出货前检验"
+          ]
+        },
+        "deliver": {
+          "title": "集货与交付",
+          "items": [
+            "出运计划",
+            "货运协调"
+          ]
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "04 — 客户市场",
+      "title": "我们的<em>客户</em>在哪里。",
+      "lede": "太平洋岛屿、欧洲、非洲与中东。选择一个市场，在地图上定位它。",
+      "filters": {
+        "all": "全部市场",
+        "pacific": "太平洋岛屿",
+        "europe": "欧洲",
+        "africa": "非洲",
+        "middleEast": "中东"
+      },
+      "europeDetail": "欧洲详情",
+      "pacificDetail": "太平洋详情",
+      "enlarged": "放大",
+      "hub": "深圳",
+      "ariaWorld": "客户市场世界地图",
+      "ariaShow": "显示 {name}，{country}",
+      "footnote": "仅展示客户市场——不包含客户名称、街道地址、项目金额或交付统计数据。从中国出发的连线表示采购往来，并非实际航运路线。",
+      "legendClient": "客户市场",
+      "legendRoute": "来自深圳的采购连线",
+      "legendIllustrative": "示意地图",
+      "locations": {
+        "tahiti": {
+          "name": "塔希提",
+          "country": "法属波利尼西亚"
+        },
+        "nukuHiva": {
+          "name": "努库希瓦",
+          "country": "法属波利尼西亚"
+        },
+        "rapaNui": {
+          "name": "拉帕努伊",
+          "country": "智利"
+        },
+        "france": {
+          "name": "法国",
+          "country": "法国"
+        },
+        "corsica": {
+          "name": "科西嘉",
+          "country": "法国"
+        },
+        "switzerland": {
+          "name": "瑞士",
+          "country": "瑞士"
+        },
+        "belgium": {
+          "name": "比利时",
+          "country": "比利时"
+        },
+        "brazzaville": {
+          "name": "布拉柴维尔",
+          "country": "刚果共和国"
+        },
+        "abidjan": {
+          "name": "阿比让",
+          "country": "科特迪瓦"
+        },
+        "dubai": {
+          "name": "迪拜",
+          "country": "阿拉伯联合酋长国"
+        }
+      }
+    },
+    "story": {
+      "eyebrow": "05 — 我们的故事",
+      "title": "扎根法属波利尼西亚，始于<em>1971</em>。",
+      "lede": "我们的创始人 Jean Pierre Baccino 于 1971 年在法属波利尼西亚的 Pirae 定居，从此扎根于此。他在建筑工程管理与房地产开发领域的工作包括 Arue 的 O'viri 住宅项目、Punaruu 体育综合体和 Outumaoro 的 Heimiti 大楼。",
+      "imageAlt": "塔希提海岸与传统海滨小屋的档案照片",
+      "captionLeft": "塔希提 Pirae——我们故事的起点",
+      "captionRight": "档案",
+      "founderName": "Jean Pierre Baccino",
+      "founderRole": "创始人",
+      "archive": {
+        "eyebrow": "档案",
+        "title": "1970 年代初的报纸报道",
+        "desc": "当时的本地报纸记录了创始人在塔希提最早的住宅与工程：12 套住房不到五个月交付，以及此后成为标准的一批早期社区项目。",
+        "caption": "塔希提报纸剪报，1970 年代"
+      },
+      "quote": "“这段经历塑造了 Oceania Sourcing 对<em>岛屿项目</em>及其供应需求的理解。”",
+      "milestones": {
+        "m1971": {
+          "year": "1971",
+          "title": "与波利尼西亚结缘",
+          "desc": "Jean Pierre Baccino 在法属波利尼西亚 Pirae 定居，开始从事建筑与房地产开发。"
+        },
+        "m2011": {
+          "year": "2011",
+          "title": "Oceania Sourcing 香港",
+          "desc": "公司在香港成立，建立通往中国供应商的直接桥梁。"
+        },
+        "m2022": {
+          "year": "2022",
+          "title": "拓展采购品类",
+          "desc": "采购范围扩大，覆盖更多面向岛屿项目的产品品类。"
+        },
+        "m2025": {
+          "year": "2025",
+          "title": "Oceania Sourcing SZ",
+          "desc": "Oceania Sourcing SZ 设立深圳办公室，让采购团队更贴近工厂。"
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "06 — 开始沟通",
+      "title": "告诉我们你需要<em>采购</em>什么。",
+      "lede": "把产品需求与交付目的地告诉我们深圳的采购团队。",
+      "cta": "发起询价",
+      "ctaNote": "一段简短的说明就足够开始。告诉我们你正在建设什么。",
+      "emailLabel": "邮箱",
+      "whatsappLabel": "WhatsApp / Messenger",
+      "phoneLabel": "电话与微信"
+    }
+  },
   "cookie": {
     "title": "我们使用 Cookie",
     "description": "为了提升您的浏览体验并进行营销分析，本站使用 Cookie 追踪。您可以选择接受或拒绝非必要 Cookie。",

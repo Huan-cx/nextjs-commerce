@@ -1,4 +1,244 @@
 {
+  "about": {
+    "meta": {
+      "title": "About Us | Easy Island Supply",
+      "description": "Sourcing from China for island businesses — supplier selection, production checks, shipment consolidation and international delivery coordination from our Shenzhen office."
+    },
+    "hero": {
+      "eyebrow": "A brand of Oceania Sourcing",
+      "title": "Sourcing from China, made easier for <em>island businesses</em>.",
+      "lead": "We help island businesses source the products and materials they need from China — from supplier selection and production checks to shipment consolidation and international delivery coordination. Small, mixed and one-off orders are welcome.",
+      "leadSecondary": "Our connection with French Polynesia shapes how we work. We understand that distance, freight costs, and the complexity of island deliveries can make purchasing difficult.",
+      "ctaPrimary": "Tell us what you need",
+      "ctaSecondary": "How we work",
+      "tag": "Shenzhen → Pacific",
+      "imageAlt": "Aerial view of an island container terminal in French Polynesia",
+      "captionTitle": "Island deliveries, planned end to end",
+      "captionPlace": "Papeete · French Polynesia",
+      "coords": "17°32′S 149°34′W",
+      "stats": {
+        "roots": {
+          "label": "Roots in Polynesia",
+          "year": "1971",
+          "value": "— Pirae, Tahiti"
+        },
+        "office": {
+          "label": "Sourcing office",
+          "value": "Shenzhen, China"
+        },
+        "categories": {
+          "label": "Product categories",
+          "value": "Furniture to robotics"
+        },
+        "markets": {
+          "label": "Client markets",
+          "value": "Pacific · Europe · Africa · Middle East"
+        }
+      }
+    },
+    "partner": {
+      "eyebrow": "01 — What we do",
+      "title": "A partner from your brief to <em>your destination</em>.",
+      "lead1": "We start with your needs, budget, and destination. We identify suitable factories, coordinate the purchasing process, follow production, arrange quality checks, and bring orders together for shipment.",
+      "lead2": "Whether you are sourcing individual products or a complete building package, our role is to connect the details across suppliers and delivery stages.",
+      "imageAlt": "Quality inspection of crated goods in a Shenzhen warehouse",
+      "stamp": "Before it<br></br>ships",
+      "captionLeft": "Consolidation & inspection",
+      "captionRight": "Shenzhen, China",
+      "features": {
+        "supplier": {
+          "title": "Supplier selection",
+          "desc": "Factory matching against your specifications, volumes, and target price."
+        },
+        "production": {
+          "title": "Production checks",
+          "desc": "Progress tracking and pre-shipment inspection before goods leave China."
+        },
+        "shipment": {
+          "title": "Shipment consolidation",
+          "desc": "Multiple suppliers combined into one planned, coordinated delivery."
+        }
+      }
+    },
+    "sourcing": {
+      "eyebrow": "02 — What we source",
+      "title": "Five categories, one <em>coordinated process</em>.",
+      "side": "From a single unit to a full container — small, mixed and one-off orders are consolidated into one planned shipment.",
+      "cards": {
+        "furniture": {
+          "title": "Furniture, appliances & white goods",
+          "desc": "Products for homes, retail businesses, and hospitality projects, informed by experience in retail and home-goods procurement.",
+          "alt": "Island resort interior furnished with rattan and teak furniture"
+        },
+        "construction": {
+          "title": "Construction materials",
+          "desc": "Coordinated building packages, from structural materials to interior finishes, for residential, hospitality, and island projects.",
+          "alt": "Construction materials staged on a tropical building site"
+        },
+        "led": {
+          "title": "LED displays",
+          "desc": "Display sourcing for commercial projects, including collaboration with our partner, an LED integrator in France."
+        },
+        "casino": {
+          "title": "Casino equipment",
+          "desc": "Flexible, customized sourcing solutions with attention to product reliability, finish quality, and each project's requirements."
+        },
+        "robotics": {
+          "title": "High-tech & robotics",
+          "desc": "Commercial robotics and consumer high-tech products, supported by strong supplier connections in China."
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "03 — How we work",
+      "title": "Four stages, from brief to <em>delivery</em>.",
+      "side": "One team follows the details across suppliers and delivery stages, so you are not coordinating factories, inspectors and freight forwarders alone.",
+      "note": "The sequence explains the work; each project's requirements may differ.",
+      "steps": {
+        "understand": {
+          "title": "Understand",
+          "items": [
+            "Product needs",
+            "Budget and destination"
+          ]
+        },
+        "source": {
+          "title": "Source",
+          "items": [
+            "Factory matching",
+            "Project coordination"
+          ]
+        },
+        "verify": {
+          "title": "Verify",
+          "items": [
+            "Production tracking",
+            "Pre-shipment inspection"
+          ]
+        },
+        "deliver": {
+          "title": "Consolidate & deliver",
+          "items": [
+            "Shipment planning",
+            "Freight coordination"
+          ]
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "04 — Client markets",
+      "title": "Where our <em>clients</em> are.",
+      "lede": "Pacific islands, Europe, Africa and the Middle East. Select a market to locate it on the map.",
+      "filters": {
+        "all": "All markets",
+        "pacific": "Pacific islands",
+        "europe": "Europe",
+        "africa": "Africa",
+        "middleEast": "Middle East"
+      },
+      "europeDetail": "Europe detail",
+      "pacificDetail": "Pacific detail",
+      "enlarged": "enlarged",
+      "hub": "Shenzhen",
+      "ariaWorld": "World map of client markets",
+      "ariaShow": "Show {name}, {country}",
+      "footnote": "Client markets only — no customer names, street addresses, project values or delivery statistics. Lines from China indicate a sourcing connection, not an exact shipping route.",
+      "legendClient": "Client market",
+      "legendRoute": "Sourcing connection from Shenzhen",
+      "legendIllustrative": "Illustrative map",
+      "locations": {
+        "tahiti": {
+          "name": "Tahiti",
+          "country": "French Polynesia"
+        },
+        "nukuHiva": {
+          "name": "Nuku Hiva",
+          "country": "French Polynesia"
+        },
+        "rapaNui": {
+          "name": "Rapa Nui",
+          "country": "Chile"
+        },
+        "france": {
+          "name": "France",
+          "country": "France"
+        },
+        "corsica": {
+          "name": "Corsica",
+          "country": "France"
+        },
+        "switzerland": {
+          "name": "Switzerland",
+          "country": "Switzerland"
+        },
+        "belgium": {
+          "name": "Belgium",
+          "country": "Belgium"
+        },
+        "brazzaville": {
+          "name": "Brazzaville",
+          "country": "Republic of the Congo"
+        },
+        "abidjan": {
+          "name": "Abidjan",
+          "country": "Côte d'Ivoire"
+        },
+        "dubai": {
+          "name": "Dubai",
+          "country": "United Arab Emirates"
+        }
+      }
+    },
+    "story": {
+      "eyebrow": "05 — Our story",
+      "title": "Roots in French Polynesia since <em>1971</em>.",
+      "lede": "Our founder, Jean Pierre Baccino, established his roots in French Polynesia in 1971, when he settled in Pirae. His work in construction project management and property development included the O'viri housing development in Arue, the Punaruu sports complex, and the Heimiti building in Outumaoro.",
+      "imageAlt": "Archival view of the Tahiti coastline with a traditional beach house",
+      "captionLeft": "Pirae, Tahiti — where our story began",
+      "captionRight": "Archive",
+      "founderName": "Jean Pierre Baccino",
+      "founderRole": "Founder",
+      "archive": {
+        "eyebrow": "From the archives",
+        "title": "Press coverage, early 1970s",
+        "desc": "Local newspapers covered the founder's first housing and construction projects in Tahiti — 12 homes delivered in under five months, and the early estates that set the standard for the work that followed.",
+        "caption": "Tahiti press clippings, 1970s"
+      },
+      "quote": "“This experience helped shape Oceania Sourcing's understanding of <em>island projects</em> and their supply needs.”",
+      "milestones": {
+        "m1971": {
+          "year": "1971",
+          "title": "A connection to Polynesia",
+          "desc": "Jean Pierre Baccino settles in Pirae, French Polynesia, and begins his work in construction and property development."
+        },
+        "m2011": {
+          "year": "2011",
+          "title": "Oceania Sourcing HK",
+          "desc": "The company is established in Hong Kong, building a direct bridge to suppliers in China."
+        },
+        "m2022": {
+          "year": "2022",
+          "title": "A broader sourcing range",
+          "desc": "The sourcing range expands to cover more product categories for island projects."
+        },
+        "m2025": {
+          "year": "2025",
+          "title": "Oceania Sourcing SZ",
+          "desc": "Oceania Sourcing SZ opens its Shenzhen office, bringing the sourcing team closer to factories."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "06 — Start a conversation",
+      "title": "Tell us what you need to <em>source</em>.",
+      "lede": "Share your product needs and delivery destination with our Shenzhen sourcing team.",
+      "cta": "Start an inquiry",
+      "ctaNote": "A short brief is enough to start. Tell us what you are building.",
+      "emailLabel": "Email",
+      "whatsappLabel": "WhatsApp / Messenger",
+      "phoneLabel": "Phone and WeChat"
+    }
+  },
   "cookie": {
     "title": "We use cookies",
     "description": "We use cookies to enhance your browsing experience and for marketing analytics. You may accept or decline non-essential cookies.",

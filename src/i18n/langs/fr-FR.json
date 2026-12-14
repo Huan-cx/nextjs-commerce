@@ -1,4 +1,244 @@
 {
+  "about": {
+    "meta": {
+      "title": "À propos | Easy Island Supply",
+      "description": "Sourcing depuis la Chine pour les entreprises insulaires — sélection de fournisseurs, contrôles de production, groupage des expéditions et coordination du transport international depuis notre bureau de Shenzhen."
+    },
+    "hero": {
+      "eyebrow": "Une marque d'Oceania Sourcing",
+      "title": "Le sourcing en Chine, simplifié pour les <em>entreprises insulaires</em>.",
+      "lead": "Nous aidons les entreprises insulaires à sourcer en Chine les produits et matériaux dont elles ont besoin — de la sélection des fournisseurs et des contrôles de production au groupage des expéditions et à la coordination du transport international. Les petites commandes, les lots mixtes et les commandes ponctuelles sont les bienvenus.",
+      "leadSecondary": "Notre lien avec la Polynésie française façonne notre façon de travailler. Nous savons que la distance, les coûts de fret et la complexité des livraisons insulaires peuvent rendre les achats difficiles.",
+      "ctaPrimary": "Dites-nous ce qu'il vous faut",
+      "ctaSecondary": "Notre méthode",
+      "tag": "Shenzhen → Pacifique",
+      "imageAlt": "Vue aérienne d'un terminal à conteneurs insulaire en Polynésie française",
+      "captionTitle": "Des livraisons insulaires planifiées de bout en bout",
+      "captionPlace": "Papeete · Polynésie française",
+      "coords": "17°32′S 149°34′W",
+      "stats": {
+        "roots": {
+          "label": "Racines en Polynésie",
+          "year": "1971",
+          "value": "— Pirae, Tahiti"
+        },
+        "office": {
+          "label": "Bureau de sourcing",
+          "value": "Shenzhen, Chine"
+        },
+        "categories": {
+          "label": "Catégories de produits",
+          "value": "Du mobilier à la robotique"
+        },
+        "markets": {
+          "label": "Marchés clients",
+          "value": "Pacifique · Europe · Afrique · Moyen-Orient"
+        }
+      }
+    },
+    "partner": {
+      "eyebrow": "01 — Notre métier",
+      "title": "Un partenaire de votre brief à <em>votre destination</em>.",
+      "lead1": "Nous partons de vos besoins, de votre budget et de votre destination. Nous identifions les usines adaptées, coordonnons les achats, suivons la production, organisons les contrôles qualité et regroupons les commandes avant expédition.",
+      "lead2": "Qu'il s'agisse de produits isolés ou d'un lot complet de construction, notre rôle est de relier les détails entre les fournisseurs et les étapes de livraison.",
+      "imageAlt": "Contrôle qualité de marchandises en caisses dans un entrepôt de Shenzhen",
+      "stamp": "Inspecté<br></br>avant départ",
+      "captionLeft": "Groupage et inspection",
+      "captionRight": "Shenzhen, Chine",
+      "features": {
+        "supplier": {
+          "title": "Sélection des fournisseurs",
+          "desc": "Mise en relation avec des usines selon vos spécifications, vos volumes et votre prix cible."
+        },
+        "production": {
+          "title": "Contrôles de production",
+          "desc": "Suivi de l'avancement et inspection avant expédition, avant que les marchandises ne quittent la Chine."
+        },
+        "shipment": {
+          "title": "Groupage des expéditions",
+          "desc": "Plusieurs fournisseurs réunis en une seule livraison planifiée et coordonnée."
+        }
+      }
+    },
+    "sourcing": {
+      "eyebrow": "02 — Ce que nous sourçons",
+      "title": "Cinq catégories, un <em>processus coordonné</em>.",
+      "side": "D'un article à un conteneur complet — les petites commandes, les lots mixtes et les commandes ponctuelles sont regroupés en une seule expédition planifiée.",
+      "cards": {
+        "furniture": {
+          "title": "Mobilier, électroménager et blanc",
+          "desc": "Des produits pour les logements, les commerces et les projets hôteliers, nourris par notre expérience du commerce de détail et des achats de biens domestiques.",
+          "alt": "Intérieur d'un complexe hôtelier insulaire meublé en rotin et teck"
+        },
+        "construction": {
+          "title": "Matériaux de construction",
+          "desc": "Des lots de construction coordonnés, des matériaux structurels aux finitions intérieures, pour les projets résidentiels, hôteliers et insulaires.",
+          "alt": "Matériaux de construction disposés sur un chantier tropical"
+        },
+        "led": {
+          "title": "Écrans LED",
+          "desc": "Sourcing d'écrans pour les projets commerciaux, dont une collaboration avec notre partenaire, intégrateur LED en France."
+        },
+        "casino": {
+          "title": "Équipements de casino",
+          "desc": "Des solutions de sourcing flexibles et personnalisées, attentives à la fiabilité, à la qualité de finition et aux exigences de chaque projet."
+        },
+        "robotics": {
+          "title": "High-tech et robotique",
+          "desc": "Robotique commerciale et produits high-tech grand public, soutenus par de solides connexions fournisseurs en Chine."
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "03 — Notre méthode",
+      "title": "Quatre étapes, du brief à la <em>livraison</em>.",
+      "side": "Une seule équipe suit les détails entre les fournisseurs et les étapes de livraison : vous ne coordonnez pas seuls usines, inspecteurs et transitaires.",
+      "note": "La séquence illustre notre travail ; les besoins de chaque projet peuvent varier.",
+      "steps": {
+        "understand": {
+          "title": "Comprendre",
+          "items": [
+            "Besoins produits",
+            "Budget et destination"
+          ]
+        },
+        "source": {
+          "title": "Sourcer",
+          "items": [
+            "Sélection des usines",
+            "Coordination du projet"
+          ]
+        },
+        "verify": {
+          "title": "Vérifier",
+          "items": [
+            "Suivi de production",
+            "Inspection avant expédition"
+          ]
+        },
+        "deliver": {
+          "title": "Regrouper et livrer",
+          "items": [
+            "Planification des expéditions",
+            "Coordination du fret"
+          ]
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "04 — Marchés clients",
+      "title": "Où se trouvent nos <em>clients</em>.",
+      "lede": "Îles du Pacifique, Europe, Afrique et Moyen-Orient. Sélectionnez un marché pour le localiser sur la carte.",
+      "filters": {
+        "all": "Tous les marchés",
+        "pacific": "Îles du Pacifique",
+        "europe": "Europe",
+        "africa": "Afrique",
+        "middleEast": "Moyen-Orient"
+      },
+      "europeDetail": "Détail Europe",
+      "pacificDetail": "Détail Pacifique",
+      "enlarged": "agrandi",
+      "hub": "Shenzhen",
+      "ariaWorld": "Carte mondiale des marchés clients",
+      "ariaShow": "Afficher {name}, {country}",
+      "footnote": "Marchés clients uniquement — aucun nom de client, adresse, montant de projet ni statistique de livraison. Les lignes depuis la Chine indiquent une relation de sourcing, et non un itinéraire maritime exact.",
+      "legendClient": "Marché client",
+      "legendRoute": "Lien de sourcing depuis Shenzhen",
+      "legendIllustrative": "Carte illustrative",
+      "locations": {
+        "tahiti": {
+          "name": "Tahiti",
+          "country": "Polynésie française"
+        },
+        "nukuHiva": {
+          "name": "Nuku Hiva",
+          "country": "Polynésie française"
+        },
+        "rapaNui": {
+          "name": "Rapa Nui",
+          "country": "Chili"
+        },
+        "france": {
+          "name": "France",
+          "country": "France"
+        },
+        "corsica": {
+          "name": "Corse",
+          "country": "France"
+        },
+        "switzerland": {
+          "name": "Suisse",
+          "country": "Suisse"
+        },
+        "belgium": {
+          "name": "Belgique",
+          "country": "Belgique"
+        },
+        "brazzaville": {
+          "name": "Brazzaville",
+          "country": "République du Congo"
+        },
+        "abidjan": {
+          "name": "Abidjan",
+          "country": "Côte d'Ivoire"
+        },
+        "dubai": {
+          "name": "Dubaï",
+          "country": "Émirats arabes unis"
+        }
+      }
+    },
+    "story": {
+      "eyebrow": "05 — Notre histoire",
+      "title": "Des racines en Polynésie française depuis <em>1971</em>.",
+      "lede": "Notre fondateur, Jean Pierre Baccino, a posé ses racines en Polynésie française en 1971, en s'installant à Pirae. Son travail dans la gestion de projets de construction et la promotion immobilière comprend le lotissement O'viri à Arue, le complexe sportif de Punaruu et l'immeuble Heimiti à Outumaoro.",
+      "imageAlt": "Vue d'archive du littoral de Tahiti avec une maison de plage traditionnelle",
+      "captionLeft": "Pirae, Tahiti — là où notre histoire a commencé",
+      "captionRight": "Archives",
+      "founderName": "Jean Pierre Baccino",
+      "founderRole": "Fondateur",
+      "archive": {
+        "eyebrow": "Archives",
+        "title": "La presse, au début des années 1970",
+        "desc": "La presse locale relatait les premiers projets de logement et de construction du fondateur à Tahiti — 12 logements livrés en moins de cinq mois, et les premiers ensembles qui ont fixé le standard pour la suite.",
+        "caption": "Coupures de presse, Tahiti, années 1970"
+      },
+      "quote": "« Cette expérience a façonné la compréhension d'Oceania Sourcing des <em>projets insulaires</em> et de leurs besoins d'approvisionnement. »",
+      "milestones": {
+        "m1971": {
+          "year": "1971",
+          "title": "Un lien avec la Polynésie",
+          "desc": "Jean Pierre Baccino s'installe à Pirae, en Polynésie française, et commence son activité dans la construction et la promotion immobilière."
+        },
+        "m2011": {
+          "year": "2011",
+          "title": "Oceania Sourcing HK",
+          "desc": "La société est créée à Hong Kong, établissant un pont direct avec les fournisseurs en Chine."
+        },
+        "m2022": {
+          "year": "2022",
+          "title": "Une gamme plus large",
+          "desc": "La gamme de sourcing s'élargit pour couvrir davantage de catégories de produits destinés aux projets insulaires."
+        },
+        "m2025": {
+          "year": "2025",
+          "title": "Oceania Sourcing SZ",
+          "desc": "Oceania Sourcing SZ ouvre son bureau à Shenzhen, rapprochant l'équipe de sourcing des usines."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "06 — Engager la conversation",
+      "title": "Dites-nous ce que vous devez <em>sourcer</em>.",
+      "lede": "Partagez vos besoins produits et votre destination avec notre équipe de sourcing à Shenzhen.",
+      "cta": "Lancer une demande",
+      "ctaNote": "Un court brief suffit pour commencer. Dites-nous ce que vous construisez.",
+      "emailLabel": "E-mail",
+      "whatsappLabel": "WhatsApp / Messenger",
+      "phoneLabel": "Téléphone et WeChat"
+    }
+  },
   "cookie": {
     "title": "Nous utilisons des cookies",
     "description": "Nous utilisons des cookies pour améliorer votre expérience de navigation et à des fins d'analyse marketing. Vous pouvez accepter ou refuser les cookies non essentiels.",
