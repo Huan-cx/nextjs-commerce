@@ -1,0 +1,1000 @@
+{
+  "about": {
+    "meta": {
+      "title": "关于我们 | Easy Island Supply",
+      "description": "为岛屿企业提供中国采购服务——从供应商筛选、生产验货到集货拼柜与国际运输协调，由我们的深圳团队全程跟进。"
+    },
+    "hero": {
+      "eyebrow": "Oceania Sourcing 旗下品牌",
+      "title": "从中国采购，让<em>岛屿企业</em>更省心。",
+      "lead": "我们帮助岛屿企业从中国采购所需的产品与材料——从供应商筛选、生产验货，到集货拼柜与国际运输协调。",
+      "leadSecondary": "我们与法属波利尼西亚的渊源，塑造了我们的工作方式。我们深知距离、运费以及岛屿配送的复杂性，都会让采购变得棘手。",
+      "ctaPrimary": "告诉我们你的需求",
+      "ctaSecondary": "了解我们的流程",
+      "tag": "深圳 → 太平洋",
+      "imageAlt": "法属波利尼西亚一座岛屿集装箱码头的航拍",
+      "captionTitle": "岛屿配送，全程规划",
+      "captionPlace": "帕皮提 · 法属波利尼西亚",
+      "coords": "17°32′S 149°34′W",
+      "stats": {
+        "roots": {
+          "label": "波利尼西亚渊源",
+          "year": "1971",
+          "value": "— 塔希提 · Pirae"
+        },
+        "office": {
+          "label": "采购办公室",
+          "value": "中国深圳"
+        },
+        "categories": {
+          "label": "产品品类",
+          "value": "从家具到机器人"
+        },
+        "markets": {
+          "label": "客户市场",
+          "value": "太平洋 · 欧洲 · 非洲 · 中东"
+        }
+      }
+    },
+    "partner": {
+      "eyebrow": "01 — 我们做什么",
+      "title": "从需求清单到<em>目的地</em>的合作伙伴。",
+      "lead1": "我们从你的需求、预算和目的地出发：匹配工厂、协调采购、跟进生产、安排验货，并把订单集中起来安排出运。",
+      "lead2": "无论是单品采购，还是整套建店或建房方案，我们的角色是把供应商与各交付环节之间的细节串联起来。",
+      "imageAlt": "深圳仓库中木箱货物的质量检验",
+      "stamp": "发运前<br></br>验货",
+      "captionLeft": "集货与验货",
+      "captionRight": "中国深圳",
+      "features": {
+        "supplier": {
+          "title": "供应商筛选",
+          "desc": "依据你的规格、数量与目标价格匹配工厂。"
+        },
+        "production": {
+          "title": "生产验货",
+          "desc": "跟进生产进度，并在货物离开中国前完成出货前检验。"
+        },
+        "shipment": {
+          "title": "集货拼柜",
+          "desc": "将多家供应商的货物合并为一次有序、协调的交付。"
+        }
+      }
+    },
+    "sourcing": {
+      "eyebrow": "02 — 我们采购什么",
+      "title": "五大品类，一套<em>协同流程</em>。",
+      "side": "从单件到整柜——小批量、多品类混合与一次性订单，都可以合并成一次计划好的发运。",
+      "cards": {
+        "furniture": {
+          "title": "家具、家电与白色家电",
+          "desc": "面向住宅、零售门店与酒店项目的产品，源自我们在零售与家居采购方面的经验。",
+          "alt": "以藤编与柚木家具布置的岛屿度假酒店室内"
+        },
+        "construction": {
+          "title": "建筑材料",
+          "desc": "从结构材料到室内饰面的整套建店与建房配套，服务住宅、酒店与岛屿项目。",
+          "alt": "热带建筑工地上堆放整齐的建筑材料"
+        },
+        "led": {
+          "title": "LED 显示屏",
+          "desc": "面向商业项目的显示屏采购，并与我们在法国的 LED 集成商伙伴协作。"
+        },
+        "casino": {
+          "title": "娱乐设备",
+          "desc": "灵活定制化的采购方案，关注产品可靠性、做工品质与每个项目的具体需求。"
+        },
+        "robotics": {
+          "title": "高科技与机器人",
+          "desc": "商用机器人与消费级高科技产品，依托我们在中国的供应商资源。"
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "03 — 我们如何工作",
+      "title": "四个阶段，从需求到<em>交付</em>。",
+      "side": "由同一个团队贯穿供应商与各交付环节的细节，你无需独自协调工厂、验货员与货代。",
+      "note": "流程用于说明工作方式；每个项目的具体需求可能有所不同。",
+      "steps": {
+        "understand": {
+          "title": "理解需求",
+          "items": [
+            "产品需求",
+            "预算与目的地"
+          ]
+        },
+        "source": {
+          "title": "寻源采购",
+          "items": [
+            "工厂匹配",
+            "项目协调"
+          ]
+        },
+        "verify": {
+          "title": "验货确认",
+          "items": [
+            "生产跟进",
+            "出货前检验"
+          ]
+        },
+        "deliver": {
+          "title": "集货与交付",
+          "items": [
+            "出运计划",
+            "货运协调"
+          ]
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "05 — 客户市场",
+      "title": "我们的<em>客户</em>在哪里。",
+      "lede": "太平洋岛屿、欧洲、非洲与中东。市场各不相同，却共享同一条来自深圳的采购通道。",
+      "hub": "深圳",
+      "ariaWorld": "客户市场世界地图",
+      "ariaShow": "显示 {name}，{country}",
+      "footnote": "仅展示客户市场——不包含客户名称、街道地址、项目金额或交付统计数据。从中国出发的连线表示采购往来，并非实际航运路线。",
+      "legendClient": "客户市场",
+      "legendRoute": "来自深圳的采购连线",
+      "legendIllustrative": "示意地图",
+      "locations": {
+        "tahiti": {
+          "name": "塔希提",
+          "country": "法属波利尼西亚"
+        },
+        "nukuHiva": {
+          "name": "努库希瓦",
+          "country": "法属波利尼西亚"
+        },
+        "rapaNui": {
+          "name": "拉帕努伊",
+          "country": "智利"
+        },
+        "france": {
+          "name": "法国",
+          "country": "法国"
+        },
+        "corsica": {
+          "name": "科西嘉",
+          "country": "法国"
+        },
+        "switzerland": {
+          "name": "瑞士",
+          "country": "瑞士"
+        },
+        "belgium": {
+          "name": "比利时",
+          "country": "比利时"
+        },
+        "brazzaville": {
+          "name": "布拉柴维尔",
+          "country": "刚果共和国"
+        },
+        "abidjan": {
+          "name": "阿比让",
+          "country": "科特迪瓦"
+        },
+        "dubai": {
+          "name": "迪拜",
+          "country": "阿拉伯联合酋长国"
+        }
+      }
+    },
+    "story": {
+      "eyebrow": "04 — 我们的故事",
+      "title": "扎根法属波利尼西亚，始于<em>1971</em>。",
+      "lede": "我们的创始人 Jean Pierre Baccino 于 1971 年在法属波利尼西亚的 Pirae 定居，从此扎根于此。他在建筑工程管理与房地产开发领域的工作包括 Arue 的 O'viri 住宅项目、Punaruu 体育综合体和 Outumaoro 的 Heimiti 大楼。",
+      "imageAlt": "塔希提海岸与传统海滨小屋的档案照片",
+      "captionLeft": "塔希提 Pirae——我们故事的起点",
+      "captionRight": "档案",
+      "founderName": "Jean Pierre Baccino",
+      "founderRole": "创始人",
+      "archive": {
+        "eyebrow": "档案",
+        "title": "1970 年代初的报纸报道",
+        "desc": "当时的本地报纸记录了创始人在塔希提最早的住宅与工程：12 套住房不到五个月交付，以及此后成为标准的一批早期社区项目。",
+        "caption": "塔希提报纸剪报，1970 年代"
+      },
+      "quote": "“这段经历塑造了 Oceania Sourcing 对<em>岛屿项目</em>及其供应需求的理解。”",
+      "milestones": {
+        "m1971": {
+          "year": "1971",
+          "title": "与波利尼西亚结缘",
+          "desc": "Jean Pierre Baccino 在法属波利尼西亚 Pirae 定居，开始从事建筑与房地产开发。"
+        },
+        "m2011": {
+          "year": "2011",
+          "title": "Oceania Sourcing 香港",
+          "desc": "公司在香港成立，建立通往中国供应商的直接桥梁。"
+        },
+        "m2022": {
+          "year": "2022",
+          "title": "拓展采购品类",
+          "desc": "采购范围扩大，覆盖更多面向岛屿项目的产品品类。"
+        },
+        "m2025": {
+          "year": "2025",
+          "title": "Oceania Sourcing SZ",
+          "desc": "Oceania Sourcing SZ 设立深圳办公室，让采购团队更贴近工厂。"
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "06 — 开始沟通",
+      "title": "告诉我们你需要<em>采购</em>什么。",
+      "lede": "把产品需求与交付目的地告诉我们深圳的采购团队。",
+      "cta": "联系我们",
+      "ctaNote": "一段简短的说明就足够开始。告诉我们你正在建设什么。",
+      "emailLabel": "邮箱",
+      "whatsappLabel": "WhatsApp / Messenger",
+      "phoneLabel": "电话与微信"
+    }
+  },
+  "contact": {
+    "eyebrow": "联系我们",
+    "title": "告诉我们你需要采购什么。",
+    "subtitle": "把产品需求与交付目的地告诉我们深圳的采购团队。",
+    "cta": "联系我们",
+    "ctaNote": "一段简短的说明就足够开始，我们会在 24 小时内回复。",
+    "emailLabel": "邮箱",
+    "whatsappLabel": "WhatsApp / Messenger",
+    "phoneLabel": "电话与微信"
+  },
+  "cookie": {
+    "title": "我们使用 Cookie",
+    "description": "为了提升您的浏览体验并进行营销分析，本站使用 Cookie 追踪。您可以选择接受或拒绝非必要 Cookie。",
+    "accept": "接受",
+    "decline": "仅必要"
+  },
+  "account": {
+    "loadFailed": "加载用户信息失败",
+    "loadingOrderDetails": "加载订单详情中..."
+  },
+  "accountSidebar": {
+    "address": "地址",
+    "b2bRfq": "RFQ",
+    "hello": "你好！",
+    "orders": "订单",
+    "profile": "个人资料",
+    "title": "我的账户",
+    "user": "用户"
+  },
+  "address": {
+    "addAddress": "添加地址",
+    "addFirstAddress": "添加第一个地址开始购物吧",
+    "addNew": "新增",
+    "addSuccess": "地址添加成功",
+    "addressLine1": "地址第一行",
+    "addressLine2": "地址第二行",
+    "addressType": "地址类型",
+    "addressTypes": {
+      "billing": "账单地址",
+      "both": "账单+收货地址",
+      "shipping": "收货地址"
+    },
+    "billing": "账单",
+    "importer": "进口商",
+    "cancel": "取消",
+    "city": "城市",
+    "company": "公司",
+    "companyName": "公司名称",
+    "country": "国家",
+    "default": "默认",
+    "defaultAddress": "设为默认地址",
+    "delete": "删除",
+    "deleteConfirm": "确定要删除这个地址吗？",
+    "deleteSuccess": "地址删除成功",
+    "edit": "编辑",
+    "editAddress": "编辑地址",
+    "eori": "EORI 号",
+    "firstName": "名",
+    "fullAddress": "详细地址",
+    "lastName": "姓",
+    "name": "姓名",
+    "noAddresses": "暂无收货地址",
+    "phone": "联系电话",
+    "phoneNumber": "电话号码",
+    "postcode": "邮编",
+    "required": "必填",
+    "save": "保存",
+    "saveAddress": "保存地址",
+    "setAsDefault": "设为默认地址",
+    "setDefault": "设为默认",
+    "shipping": "收货",
+    "state": "省份/州",
+    "street": "街道",
+    "title": "地址管理",
+    "unknown": "未知",
+    "update": "更新",
+    "updateSuccess": "地址更新成功",
+    "vat": "VAT 税号",
+    "zipCode": "邮政编码"
+  },
+  "auth": {
+    "alreadyHaveAccount": "已有账户？",
+    "becomeUser": "成为用户",
+    "confirmNewPassword": "确认新密码",
+    "confirmNewPasswordPlaceholder": "请确认新密码",
+    "confirmPassword": "确认密码",
+    "confirmPasswordPlaceholder": "请输入确认密码",
+    "createAccount": "创建账户",
+    "email": "邮箱",
+    "emailPlaceholder": "请输入邮箱地址",
+    "firstName": "名字",
+    "firstNamePlaceholder": "请输入名字",
+    "lastName": "姓氏",
+    "lastNamePlaceholder": "请输入姓氏",
+    "newCustomer": "新客户？",
+    "newPassword": "新密码",
+    "newPasswordPlaceholder": "请输入新密码",
+    "noAccount": "还没有账户？",
+    "password": "密码",
+    "passwordPlaceholder": "请输入密码",
+    "register": "注册",
+    "signIn": "登录",
+    "signUp": "注册",
+    "welcomeMessage": "欢迎来到我们的商店，很高兴您成为我们的会员。"
+  },
+  "b2b": {
+    "address": {
+      "addNewAddress": "添加新地址",
+      "addNewAddressSubtitle": "填写以下信息以添加新地址",
+      "addressInformation": "地址信息",
+      "addressLine1": "地址行 1",
+      "addressLine1Placeholder": "请输入街道地址",
+      "addressLine2": "地址行 2",
+      "addressLine2Placeholder": "请输入地址行 2（可选）",
+      "cancel": "取消",
+      "city": "城市",
+      "cityPlaceholder": "请输入城市",
+      "companyInformation": "公司信息",
+      "companyName": "公司名称",
+      "companyNamePlaceholder": "请输入公司名称",
+      "contactDetails": "联系方式",
+      "contactInformation": "联系人信息",
+      "country": "国家",
+      "countryPlaceholder": "请选择国家",
+      "editAddress": "编辑地址",
+      "editAddressSubtitle": "更新以下地址信息",
+      "email": "邮箱地址",
+      "emailPlaceholder": "请输入邮箱地址",
+      "eoriNumber": "EORI 号",
+      "eoriNumberPlaceholder": "请输入 EORI 号",
+      "firstName": "名字",
+      "firstNamePlaceholder": "请输入名字",
+      "lastName": "姓氏",
+      "lastNamePlaceholder": "请输入姓氏",
+      "phoneNumber": "电话号码",
+      "phoneNumberPlaceholder": "请输入电话号码",
+      "postalCode": "邮政编码",
+      "postalCodePlaceholder": "请输入邮政编码",
+      "save": "保存",
+      "stateProvince": "州/省",
+      "stateProvincePlaceholder": "请输入州/省",
+      "vatNumber": "VAT 税号",
+      "vatNumberPlaceholder": "请输入 VAT 税号"
+    },
+    "common": {
+      "address": "地址",
+      "noSavedAddresses": "暂无已保存的地址",
+      "or": "或者",
+      "sameAsBillingAddress": "与账单地址相同",
+      "selectFromSavedAddresses": "从已保存的地址中选择"
+    },
+    "createRfq": {
+      "address": "地址",
+      "cancel": "取消",
+      "cartEmpty": "购物车为空，请先添加商品",
+      "city": "城市",
+      "cityPlaceholder": "请输入城市",
+      "cityRequired": "请输入城市",
+      "clickSubmitToComplete": "点击右侧的\"提交询价\"完成",
+      "completeStepsToSubmit": "完成所有步骤以提交",
+      "contactInfo": "联系信息",
+      "contactName": "联系人姓名",
+      "contactNamePlaceholder": "请输入联系人姓名",
+      "contactNameRequired": "请输入联系人姓名",
+      "country": "国家",
+      "countryPlaceholder": "请选择国家",
+      "countryRequired": "请选择国家",
+      "currentPrice": "当前价格",
+      "deliveryPort": "目的地 / 交付港口",
+      "deliveryPortPlaceholder": "例如：France, Port of Marseille",
+      "deliveryPortRequired": "请输入目的地或交付港口",
+      "email": "邮箱地址",
+      "emailInvalid": "请输入有效的邮箱地址",
+      "emailPlaceholder": "请输入邮箱地址",
+      "emailRequired": "请输入邮箱地址",
+      "expectedDeliveryDate": "期望交货日期",
+      "expectedDeliveryType": "期望交货期",
+      "expectedDeliveryTypeOptions": {
+        "ASAP": "越快越好",
+        "CUSTOM_DATE": "指定日期",
+        "WITHIN_30_DAYS": "30天内",
+        "WITHIN_60_DAYS": "60天内"
+      },
+      "expectedDeliveryTypePlaceholder": "请选择期望交货期",
+      "expectedPrice": "期望价格",
+      "expectedPriceDescription": "为每件商品设置您的目标价格。这有助于供应商了解您的预算期望。",
+      "expectedPricePlaceholder": "输入期望价格",
+      "expectedPriceTitle": "商品级期望价格",
+      "expectedSubtotal": "期望小计",
+      "failed": "创建询价单失败",
+      "incoterms": "贸易术语",
+      "incotermsOptions": {
+        "CIF": "CIF - 成本保险运费",
+        "DAP": "DAP - 目的地交货",
+        "DDP": "DDP - 完税后交货",
+        "DDP_EXCLUDING_VAT": "DDP Excluding VAT - 完税后交货（不含增值税）",
+        "EXW": "EXW - 工厂交货",
+        "FOB": "FOB - 船上交货",
+        "UNKNOWN": "不知道/由供应商推荐"
+      },
+      "incotermsPlaceholder": "请选择贸易术语",
+      "incotermsRequired": "请选择贸易术语",
+      "items": "件",
+      "next": "下一步",
+      "postalCode": "邮政编码",
+      "postalCodePlaceholder": "请输入邮政编码",
+      "postalCodeRequired": "请输入邮政编码",
+      "prev": "上一步",
+      "pricingInfo": "价格信息",
+      "quantity": "数量",
+      "requirement": "需求说明",
+      "requirementPlaceholder": "请输入您的需求说明（可选）",
+      "requirements": "需求说明",
+      "saveAndContinue": "保存并继续",
+      "selectAddress": "选择地址",
+      "selectedAddress": "已选地址",
+      "selectedItems": "已选商品",
+      "shippingInfo": "运输信息",
+      "steps": {
+        "contact": "联系方式",
+        "delivery": "交付信息",
+        "price": "目标价格",
+        "review": "确认提交"
+      },
+      "submit": "提交询价",
+      "submitButtonDescription": "提交前请仔细检查以上信息",
+      "submitRFQ": "提交询价单",
+      "subtotal": "小计",
+      "success": "询价单创建成功！",
+      "targetCurrency": "币种",
+      "targetCurrencyOptions": {
+        "CNY": "CNY - 人民币",
+        "EUR": "EUR - 欧元",
+        "GBP": "GBP - 英镑",
+        "JPY": "JPY - 日元",
+        "USD": "USD - 美元"
+      },
+      "targetCurrencyPlaceholder": "请选择币种",
+      "targetPrice": "目标价格",
+      "targetPricePlaceholder": "请输入目标价格",
+      "targetPriceUnit": "价格单位",
+      "targetPriceUnitOptions": {
+        "PER_ITEM": "每件",
+        "TOTAL": "总计"
+      },
+      "targetPriceUnitPlaceholder": "请选择价格单位",
+      "title": "创建询价单",
+      "totalExpectedPrice": "期望总价",
+      "totalItems": "商品总数"
+    },
+    "expectedDeliveryTypeOptions": {
+      "ASAP": "越快越好",
+      "CUSTOM_DATE": "指定日期",
+      "WITHIN_30_DAYS": "30天内",
+      "WITHIN_60_DAYS": "60天内"
+    },
+    "orderConfirmation": {
+      "addressConfirm": "地址确认",
+      "addressInfo": "地址信息",
+      "back": "返回",
+      "billingAddress": "账单地址",
+      "billingAddressRequired": "请填写账单地址",
+      "importerAddress": "进口商地址",
+      "importerAddressRequired": "请填写进口商地址",
+      "currency": "货币",
+      "edit": "编辑",
+      "incoterms": "贸易条款",
+      "items": "商品列表",
+      "nextStep": "下一步",
+      "orderCreatedFailed": "订单创建失败",
+      "orderCreatedSuccess": "订单创建成功",
+      "priceSummary": "价格汇总",
+      "quantity": "数量",
+      "quotationNotValid": "该报价单已失效",
+      "receiverAddress": "收货地址",
+      "receiverAddressRequired": "请填写收货地址",
+      "remark": "订单备注",
+      "remarkPlaceholder": "请输入订单的特殊说明",
+      "sameAsBilling": "与账单地址相同",
+      "stepAddress": "地址信息",
+      "stepConfirm": "确认订单",
+      "submitOrder": "提交订单",
+      "subtotal": "小计",
+      "supplier": "供应商",
+      "title": "确认订单",
+      "total": "总计",
+      "validUntil": "有效期至",
+      "quotationInfo": "报价信息"
+    },
+    "quotationDetail": {
+      "accept": "接受报价",
+      "acceptFailed": "接受报价失败",
+      "acceptSuccess": "报价接受成功",
+      "acceptWarning": "接受此报价即表示您同意条款和报价价格。您将被重定向至确认订单页面。",
+      "actionFailed": "操作失败，请重试。",
+      "back": "返回",
+      "basicInfo": "基本信息",
+      "currency": "货币",
+      "deliveryPort": "交货港口",
+      "incoterms": "贸易条款",
+      "items": "商品列表",
+      "paymentTerms": "付款条款",
+      "postDeliveryPayment": "收货后付款",
+      "preDeliveryPayment": "发货前付款",
+      "priceSummary": "价格汇总",
+      "productionPayment": "生产付款",
+      "quantity": "数量",
+      "reject": "拒绝报价",
+      "rejectFailed": "拒绝报价失败",
+      "rejectSuccess": "报价拒绝成功",
+      "remark": "备注",
+      "status": {
+        "accepted": "已接受",
+        "canceled": "已取消",
+        "expired": "已过期",
+        "inquiring": "询价中",
+        "pending": "待报价",
+        "quoted": "已报价",
+        "rejected": "已拒绝",
+        "unknown": "未知"
+      },
+      "statusLabel": "状态",
+      "subtotal": "小计",
+      "supplier": "供应商",
+      "title": "报价单详情",
+      "total": "总计",
+      "unitPrice": "单价",
+      "validUntil": "有效期至"
+    },
+    "rfq": {
+      "addNew": "创建新询价单",
+      "columns": {
+        "action": "操作",
+        "date": "创建日期",
+        "items": "商品数量",
+        "rfqNo": "询价编号",
+        "status": "状态"
+      },
+      "items": "商品",
+      "loading": "加载中...",
+      "noData": "暂无询价单",
+      "pagination": {
+        "next": "下一页",
+        "of": "页，共",
+        "page": "第",
+        "previous": "上一页"
+      },
+      "status": {
+        "inquiring": "询价中",
+        "quoted": "已报价",
+        "ordered": "已下单",
+        "expired": "已过期",
+        "canceled": "已取消",
+        "unknown": "未知状态"
+      },
+      "tabs": {
+        "accepted": "已接受",
+        "all": "全部",
+        "canceled": "已取消",
+        "completed": "已完成",
+        "ordered": "已下单",
+        "expired": "已过期",
+        "draft": "草稿",
+        "pending": "待报价",
+        "processing": "处理中",
+        "quoted": "已报价",
+        "rejected": "已拒绝",
+        "submitted": "已提交"
+      },
+      "title": "我的询价单",
+      "viewDetails": "查看详情"
+    },
+    "rfqDetail": {
+      "back": "返回列表",
+      "basicInfo": "基本信息",
+      "cancel": "取消询价",
+      "cancelFailed": "取消询价单失败",
+      "cancelSuccess": "询价单已取消",
+      "city": "城市",
+      "contactInfo": "联系信息",
+      "contactName": "联系人",
+      "country": "国家",
+      "createTime": "创建时间",
+      "deliveryInfo": "交货信息",
+      "deliveryPort": "交货港口",
+      "email": "邮箱",
+      "expectedDeliveryDate": "期望交货日期",
+      "expectedDeliveryType": "期望交货类型",
+      "expectedDeliveryTypeOptions": {
+        "ASAP": "越快越好",
+        "CUSTOM_DATE": "指定日期",
+        "WITHIN_30_DAYS": "30天内",
+        "WITHIN_60_DAYS": "60天内"
+      },
+      "expectedPrice": "期望价格",
+      "expectedSubtotal": "期望小计",
+      "incoterms": "国际贸易术语",
+      "items": "商品列表",
+      "postalCode": "邮政编码",
+      "priceInfo": "价格信息",
+      "quantity": "数量",
+      "requirement": "需求说明",
+      "status": {
+        "inquiring": "询价中",
+        "quoted": "已报价",
+        "canceled": "已取消",
+        "unknown": "未知状态",
+        "completed": "已完成",
+        "ordered": "已下单"
+      },
+      "statusLabel": "状态",
+      "submitTime": "提交时间",
+      "supplier": "供应商",
+      "targetCurrency": "目标币种",
+      "targetPrice": "目标价格",
+      "title": "询价单详情",
+      "totalExpectedPrice": "期望总价",
+      "validUntil": "有效期至",
+      "viewQuotation": "查看报价"
+    },
+    "inquiry": {
+      "title": "需求询价",
+      "subtitle": "填写您的联系方式与采购需求，专属顾问将尽快联系您并出具源头厂货报价单。",
+      "email": "邮箱",
+      "emailPlaceholder": "请输入您的邮箱地址",
+      "emailRequired": "请输入邮箱地址",
+      "emailInvalid": "请输入有效的邮箱地址",
+      "company": "公司名称",
+      "companyPlaceholder": "请输入您的公司名称",
+      "companyRequired": "请输入公司名称",
+      "country": "国家或地区",
+      "countryPlaceholder": "请选择国家或地区",
+      "countryRequired": "请选择国家或地区",
+      "budgetAmount": "预计采购预算",
+      "budgetAmountPlaceholder": "请输入预算金额",
+      "budgetAmountRequired": "请输入预算金额",
+      "budgetAmountInvalid": "预算金额必须大于 0",
+      "budgetCurrency": "币种",
+      "budgetCurrencyPlaceholder": "请选择币种",
+      "budgetCurrencyRequired": "请选择币种",
+      "description": "采购需求描述",
+      "descriptionPlaceholder": "请描述您需要采购的商品、数量、规格等需求信息",
+      "descriptionRequired": "请输入采购需求描述",
+      "currencyOptions": {
+        "USD": "USD 美元",
+        "EUR": "EUR 欧元",
+        "CNY": "CNY 人民币",
+        "GBP": "GBP 英镑",
+        "JPY": "JPY 日元"
+      },
+      "submit": "提交询价",
+      "success": "询价提交成功，我们将尽快与您联系",
+      "failed": "询价提交失败，请稍后重试"
+    }
+  },
+  "cart": {
+    "addToCart": "加入清单",
+    "checkout": "生成询价单",
+    "createRfq": "创建询价单",
+    "empty": "您的清单是空的。",
+    "minOrderQty": "最小起订量：{minQty}",
+    "noStockAvailable": "暂无库存",
+    "outOfStock": "缺货",
+    "selectOption": "请选择一个选项",
+    "title": "我的清单",
+    "total": "总计",
+    "addedSuccess": "成功加入清单",
+    "removedSuccess": "已从清单中移除",
+    "quantityUpdated": "数量更新成功",
+    "mergedSuccess": "清单合并成功"
+  },
+  "checkout": {
+    "address": "地址",
+    "email": "输入邮箱 *",
+    "emailPlaceholder": "example@gmail.com",
+    "payment": "支付",
+    "review": "确认",
+    "shipping": "配送"
+  },
+  "common": {
+    "actions": {
+      "back": "返回",
+      "cancel": "取消",
+      "delete": "删除",
+      "edit": "编辑",
+      "submit": "提交",
+      "viewDetails": "查看详情"
+    },
+    "fields": {
+      "action": "操作",
+      "date": "日期",
+      "status": "状态",
+      "total": "金额"
+    },
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "pagination": {
+      "next": "下一页",
+      "of": "页，共",
+      "page": "第",
+      "previous": "上一页"
+    },
+    "status": {
+      "canceled": "已取消",
+      "cancelled": "已取消",
+      "completed": "已完成",
+      "pending": "待处理",
+      "processing": "处理中",
+      "unknown": "未知"
+    }
+  },
+  "credentialModal": {
+    "account": "账户",
+    "loading": "加载中",
+    "loadingSession": "验证会话中...",
+    "logOut": "退出登录",
+    "logoutFailed": "退出登录失败，请重试。",
+    "logoutSuccess": "您已成功退出登录！",
+    "manageCartOrders": "管理购物车、订单",
+    "signIn": "登录",
+    "signUp": "注册",
+    "welcomeGuest": "欢迎访客"
+  },
+  "error": {
+    "message": "我们的网站遇到了问题。这可能是一个临时问题，请重试您的操作。",
+    "title": "哎呀！",
+    "tryAgain": "重试"
+  },
+  "filters": {
+    "sortPlaceholder": "选择排序方式"
+  },
+  "footer": {
+    "menuColumn1": "公司",
+    "menuColumn2": "支持",
+    "menuColumn3": "更多"
+  },
+  "forgetPassword": {
+    "backToSignIn": "返回登录？",
+    "description": "如果您忘记了密码，请输入您的电子邮件地址来找回密码。",
+    "emailInvalid": "请输入有效的电子邮件地址。",
+    "emailLabel": "输入您的电子邮件地址",
+    "emailPlaceholder": "输入电子邮件地址",
+    "emailRequired": "邮箱是必填项",
+    "errorMessage": "发送邮件失败。",
+    "submitButton": "重置密码",
+    "successMessage": "重置密码邮件已发送。请检查您的收件箱。",
+    "title": "找回密码",
+    "unknownError": "发生未知错误。"
+  },
+  "header": {
+    "address": "地址",
+    "b2bRfq": "询价",
+    "orders": "订单",
+    "profile": "资料",
+    "title": "我的账户"
+  },
+  "home": {
+    "relatedProducts": "相关商品"
+  },
+  "loginForm": {
+    "description": "如果您有账户，请使用您的电子邮件地址登录。",
+    "email": "邮箱",
+    "emailInvalid": "请输入有效的电子邮件地址。",
+    "emailLabel": "输入您的电子邮件地址",
+    "emailPlaceholder": "输入您的电子邮件地址",
+    "emailRequired": "邮箱是必填项",
+    "errorMessage": "发生错误，请重试。",
+    "forgotPassword": "忘记密码？",
+    "invalidCredentials": "登录凭据无效。",
+    "loggingIn": "登录中...",
+    "mergeCartFailed": "无法合并您的购物车。请联系客服。",
+    "password": "密码",
+    "passwordLabel": "输入密码",
+    "passwordMinLength": "至少包含2个字符",
+    "passwordNumber": "至少包含一个数字。",
+    "passwordPlaceholder": "输入您的密码",
+    "passwordRequired": "密码是必填项",
+    "submit": "登录",
+    "title": "登录您的账户",
+    "welcomeMessage": "欢迎！登录成功。"
+  },
+  "mobileMenu": {
+    "category": "分类",
+    "searchPlaceholder": "搜索分类、产品或规格...",
+    "noSubcategories": "暂无子分类"
+  },
+  "navbar": {
+    "account": "账户",
+    "all": "全部",
+    "allCategories": "全部产品分类",
+    "browseProducts": "浏览 {name} 产品",
+    "cart": "列表",
+    "categories": "分类",
+    "home": "首页",
+    "products": "产品",
+    "wholesale": "需求询价",
+    "projects": "工程案例",
+    "aboutUs": "关于我们",
+    "contactUs": "联系我们",
+    "selectCategory": "选择左侧分类查看详细产品",
+    "bulkPurchase": "工程大宗采购",
+    "bulkQuote": "大宗工程批量询价",
+    "bulkQuoteDesc": "支持上传BOM表，最快2小时专人出具源头厂货报价单。",
+    "requestQuote": "立即发起询价",
+    "catalogManual": "2026产品类目选型手册",
+    "catalogSize": "PDF / 45.2 MB",
+    "hotline": "专属客服热线：400-123-4567"
+  },
+  "notFound": {
+    "backToHome": "返回首页",
+    "title": "哎呀！此分类暂无商品"
+  },
+  "order": {
+    "missingPage": "页面缺失，但您喜欢的下一把椅子只需点击即可。",
+    "orderPlaced": "您的订单已成功提交"
+  },
+  "orderDetail": {
+    "adjustDiscount": "价格调整",
+    "amountPaid": "已付金额",
+    "back": "返回订单列表",
+    "billingAddress": "账单地址",
+    "importerAddress": "进口商地址",
+    "contact": "联系方式",
+    "contractNo": "合同编号",
+    "couponDiscount": "优惠券优惠",
+    "currency": "币种",
+    "deliveryFee": "配送费",
+    "discount": "折扣",
+    "freeShipping": "免费配送",
+    "grandTotal": "应付总额",
+    "incoterms": "贸易条款",
+    "information": "订单信息",
+    "moneyTransfer": "银行转账",
+    "notFound": "订单未找到。",
+    "orderDate": "下单日期",
+    "orderInfo": "基本信息",
+    "orderNo": "订单号",
+    "orderTimeline": "订单时间线",
+    "paid": "已支付",
+    "paymentMethod": "支付方式",
+    "paymentStatus": "支付状态",
+    "price": "价格",
+    "priceSummary": "费用明细",
+    "product": "商品",
+    "productList": "商品明细",
+    "products": "商品",
+    "quantity": "数量",
+    "refundAmount": "退款金额",
+    "shipping": "配送与支付",
+    "shippingAddress": "收货地址",
+    "shippingFee": "运费",
+    "shippingMethod": "配送方式",
+    "shippingPaymentDetails": "配送与支付详情",
+    "status": {
+      "cancelled": "已取消",
+      "completed": "已完成",
+      "pending": "待处理",
+      "shipped": "已发货",
+      "unknown": "未知",
+      "unpaid": "待付款"
+    },
+    "subtotal": "小计",
+    "summary": "订单摘要",
+    "surcharge": "附加费用",
+    "timeline": {
+      "cancelled": "订单取消",
+      "completed": "订单完成",
+      "created": "订单创建",
+      "paid": "支付确认",
+      "shipped": "商品发出"
+    },
+    "title": "订单详情",
+    "total": "总计",
+    "trackingNo": "物流单号",
+    "unitPrice": "单价",
+    "unpaid": "待支付"
+  },
+  "orders": {
+    "action": "操作",
+    "all": "全部订单",
+    "completed": "已完成",
+    "date": "日期",
+    "loading": "加载中...",
+    "more": "件",
+    "noOrders": "暂无订单",
+    "orderId": "订单编号",
+    "pagination": {
+      "next": "下一页",
+      "of": "页，共",
+      "page": "第",
+      "previous": "上一页"
+    },
+    "processing": "处理中",
+    "productCount": "商品数",
+    "status": {
+      "cancelled": "已取消",
+      "completed": "已完成",
+      "pending": "待处理",
+      "shipped": "已发货",
+      "unknown": "未知",
+      "unpaid": "待付款"
+    },
+    "statusLabel": "状态",
+    "title": "我的订单",
+    "total": "金额",
+    "viewDetails": "查看详情"
+  },
+  "product": {
+    "additionalInformation": "附加信息",
+    "description": "描述",
+    "details": "产品详情",
+    "ratings": "评价"
+  },
+  "productReview": {
+    "addImage": "添加图片",
+    "closeForm": "关闭评价表单",
+    "comment": "评价内容",
+    "commentPlaceholder": "请输入评价内容",
+    "commentRequired": "请输入评价内容",
+    "fillRequiredFields": "请填写所有必填字段",
+    "preview": "预览",
+    "rating": "评分",
+    "reviewTitle": "标题",
+    "reviewTitlePlaceholder": "请输入标题",
+    "selectRating": "请选择评分",
+    "submit": "提交",
+    "submitFailed": "评价提交失败，请重试。",
+    "submitSuccess": "评价提交成功！",
+    "submitting": "提交中...",
+    "title": "撰写评价",
+    "titleRequired": "请输入标题"
+  },
+  "profile": {
+    "avatarUrl": "头像URL",
+    "cancel": "取消",
+    "changePassword": "修改密码",
+    "codeSent": "验证码已发送到您的邮箱",
+    "codeSentToEmail": "验证码将通过邮件发送到您的邮箱",
+    "editProfile": "编辑资料",
+    "email": "邮箱",
+    "emailAddress": "电子邮箱",
+    "enterAvatarUrl": "输入头像URL",
+    "enterEmail": "输入您的邮箱",
+    "enterNewPassword": "输入新密码",
+    "enterNickname": "输入您的昵称",
+    "enterVerificationCode": "输入验证码",
+    "fullName": "姓名",
+    "memberSince": "会员时间",
+    "na": "暂无",
+    "newPassword": "新密码",
+    "nickname": "昵称",
+    "passwordSuccess": "密码修改成功！",
+    "phone": "电话",
+    "saveChanges": "保存更改",
+    "sendCode": "发送验证码",
+    "setEmailFirst": "请先设置邮箱地址",
+    "title": "个人资料",
+    "updatePassword": "更新密码",
+    "verificationCode": "验证码"
+  },
+  "search": {
+    "allTopProducts": "全部热门产品",
+    "noProductsFound": "没有找到匹配的产品",
+    "noProductsMatch": "没有找到匹配 \"{searchValue}\" 的产品",
+    "placeholder": "搜索产品...",
+    "searchResults": "搜索结果",
+    "sortBy": "排序方式"
+  }
+}
