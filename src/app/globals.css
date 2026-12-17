@@ -51,13 +51,13 @@ body::-webkit-scrollbar-thumb {
   /* Font sizes */
   --font-size-xxs: 13px;
   /* Font family */
-  --font-family-outfit: var(--font-outfit), system-ui, sans-serif;
+    --font-family-outfit: Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 /* GLOBAL VARIABLES */
 :root {
   /* Font families */
-  font-family: var(--font-outfit), system-ui, sans-serif;
+    font-family: Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
   --background: #ffffff;
   --foreground: #000;
   --color-selected-black: #00000099;
@@ -116,7 +116,8 @@ body::-webkit-scrollbar-thumb {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-outfit), system-ui, sans-serif;
+    font-family: Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
 }
 
 @layer components {
@@ -148,19 +149,18 @@ body {
 
   .prose h1 {
     margin: 12px 0 !important;
-    font-family: Outfit, sans-serif !important;
     font-size: 24px !important;
     font-weight: 600 !important;
   }
 
   .prose p {
     color: var(--color-selected-black) !important;
-    font-weight: 300 !important;
+      font-weight: 400 !important;
   }
 
   .dark .prose p {
     color: white !important;
-    font-weight: 300 !important;
+      font-weight: 400 !important;
   }
 
   .margin-t {
@@ -198,4 +198,53 @@ body {
     touch-action: none;
     -webkit-overflow-scrolling: none;
   }
+}
+
+/* 导航栏右侧「联系我们」CTA：桌面端常显，小屏隐藏 */
+@media (max-width: 639px) {
+    .nav-cta {
+        display: none !important;
+    }
+}
+
+/* CTA hover 反馈（内联样式无法写 hover，这里用 !important 覆盖） */
+.nav-cta:hover,
+.cta-primary:hover {
+    background-color: #1d4ed8 !important;
+    border-color: #1d4ed8 !important;
+    color: #ffffff !important;
+}
+
+/* ------------------------------------------------------------------
+   页面外壳：内容不足一屏时，页脚始终贴底（纯 CSS，不依赖工具类）
+   body(pb-16 / lg:pb-0) → main → main(public) → div(content) → footer
+   ------------------------------------------------------------------ */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+body > main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+}
+
+/* (public) 布局内的内容外壳 */
+body > main main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: calc(100vh - 4rem);
+}
+
+/* 内容区吃掉剩余高度，把页脚推到最底部 */
+body > main main > div {
+    flex: 1 1 auto;
+}
+
+@media (min-width: 1024px) {
+    body > main main {
+        min-height: 100vh;
+    }
 }

@@ -7,8 +7,8 @@
     --blue: #2f6fa8;
     --accent: #f5822b;
     --text: #33475b;
-    --muted: #64768b;
-    --faint: #8ba0b4;
+    --muted: #566b80;
+    --faint: #7f93a8;
     --line: #dfe7f1;
     --line-soft: #edf2f8;
     --panel: #f4f7fb;
@@ -18,8 +18,7 @@
 
     background: #fff;
     color: var(--text);
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: auto;
 }
 
 .page *,
@@ -87,7 +86,7 @@
 }
 
 .sectionTitle {
-    font-size: clamp(28px, 3vw, 38px);
+    font-size: clamp(28px, 3.1vw, 40px);
     font-weight: 600;
     line-height: 1.12;
     letter-spacing: -0.025em;
@@ -104,9 +103,9 @@
 
 .side p {
     margin: 0;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.72;
-    color: var(--muted);
+    color: #4d5f6e;
 }
 
 .side p + p {
@@ -226,53 +225,10 @@
     max-width: 470px;
 }
 
-.heroStrip {
-    position: relative;
-    z-index: 1;
-    border-top: 1px solid var(--line);
-}
-
-.heroStripGrid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    padding-top: 26px;
-    padding-bottom: 30px;
-}
-
-.heroStat {
-    padding: 0 26px;
-    border-left: 1px solid var(--line);
-}
-
-.heroStat:first-child {
-    padding-left: 0;
-    border-left: 0;
-}
-
-.heroStat small {
-    display: block;
-    font-size: 9.5px;
-    font-weight: 500;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--faint);
-    margin-bottom: 9px;
-}
-
-.heroStat strong {
-    display: block;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.4;
-    color: var(--navy);
-    letter-spacing: -0.01em;
-}
-
 /* ---------------- one section skeleton for every block ---------------- */
 .section {
     padding: 88px 0;
     border-top: 1px solid var(--line-soft);
-    scroll-margin-top: 90px;
 }
 
 .sectionHead {
@@ -293,61 +249,47 @@
 .card {
     display: flex;
     flex-direction: column;
-    background: #fff;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 22px;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    background: #f3f6fa;
+    border: 1px solid transparent;
+    border-radius: 16px;
+    padding: 22px 18px;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .card:hover {
-    border-color: #c9d9e9;
-    box-shadow: 0 12px 26px rgba(18, 40, 63, 0.06);
+    background: #edf2f9;
+    box-shadow: 0 14px 30px rgba(18, 40, 63, 0.07);
     transform: translateY(-2px);
 }
 
 .cardTop {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 18px;
-}
-
-.cardIdx {
-    font-size: 10.5px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    color: #9aacbe;
-    font-variant-numeric: tabular-nums;
-    padding-top: 5px;
+    margin-bottom: 20px;
 }
 
 .cardIcon {
-    display: flex;
+    display: block;
     flex: 0 0 auto;
 }
 
 .cardIcon svg {
     display: block;
-    width: 56px;
-    height: 56px;
+    width: 96px;
+    height: auto;
 }
 
 .card h3 {
-    font-size: 14.8px;
+    font-size: clamp(16.5px, 1.3vw, 18px);
     font-weight: 600;
-    line-height: 1.4;
+    line-height: 1.35;
     color: var(--navy);
-    margin: 0 0 8px;
+    margin: 0 0 10px;
     letter-spacing: -0.01em;
 }
 
 .card p {
-    font-size: 12.5px;
+    font-size: 14px;
     line-height: 1.7;
-    color: var(--muted);
+    color: #4d5f6e;
     margin: 0;
 }
 
@@ -360,9 +302,9 @@
 .cardList li {
     position: relative;
     padding-left: 13px;
-    font-size: 12.5px;
+    font-size: 13px;
     line-height: 1.9;
-    color: var(--muted);
+    color: #4d5f6e;
 }
 
 .cardList li::before {
@@ -466,16 +408,16 @@
 }
 
 .milestone {
-    background: #fff;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 22px;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    background: #f3f6fa;
+    border: 1px solid transparent;
+    border-radius: 16px;
+    padding: 22px 18px;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .milestone:hover {
-    border-color: #c9d9e9;
-    box-shadow: 0 12px 26px rgba(18, 40, 63, 0.06);
+    background: #edf2f9;
+    box-shadow: 0 14px 30px rgba(18, 40, 63, 0.07);
     transform: translateY(-2px);
 }
 
@@ -510,11 +452,11 @@
 
 .archive {
     display: grid;
-    grid-template-columns: 240px 1fr;
-    gap: 30px;
+    grid-template-columns: 196px 1fr;
+    gap: 26px;
     align-items: center;
-    margin: 28px 0 0;
-    padding: 18px;
+    margin: 24px 0 0;
+    padding: 16px;
     background: #fff;
     border: 1px solid var(--line);
     border-radius: 12px;
@@ -524,7 +466,7 @@
     position: relative;
     display: block;
     width: 100%;
-    max-width: 240px;
+    max-width: 196px;
     aspect-ratio: 683 / 1024;
     padding: 0;
     overflow: hidden;
@@ -676,36 +618,10 @@
 }
 
 /* ---------------- 04 clients / map ---------------- */
-.chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 0 0 16px;
-}
-
-.chip {
-    border: 1px solid var(--line);
-    background: #fff;
-    color: var(--text);
-    border-radius: 999px;
-    padding: 8px 15px;
-    font-size: 12px;
-    cursor: pointer;
-    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-}
-
-.chip:hover {
-    border-color: #b9cade;
-}
-
-.chip.isActive {
-    background: var(--btn);
-    border-color: var(--btn);
-    color: #fff;
-}
-
 .mapFrame {
     position: relative;
+    max-width: 1020px;
+    margin: 0 auto;
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 14px;
@@ -742,10 +658,6 @@
     transition: opacity 0.25s ease;
 }
 
-.route.isDim {
-    opacity: 0.25;
-}
-
 .hub {
     fill: var(--btn);
 }
@@ -774,10 +686,6 @@
 .pinLabel.isActive {
     border-color: var(--btn);
     box-shadow: 0 4px 12px rgba(18, 40, 63, 0.16);
-}
-
-.pinLabel.isDim {
-    opacity: 0.28;
 }
 
 .pinLabel:focus-visible {
@@ -907,8 +815,7 @@
     pointer-events: none;
 }
 
-.contactCopy,
-.channels {
+.contactCopy {
     position: relative;
     z-index: 1;
 }
@@ -939,83 +846,6 @@
     font-size: 11px;
     line-height: 1.6;
     color: var(--faint);
-}
-
-.channels {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.channel {
-    display: grid;
-    grid-template-columns: 42px 1fr 18px;
-    align-items: center;
-    gap: 14px;
-    background: #fff;
-    border: 1px solid var(--line);
-    border-radius: 11px;
-    padding: 14px 16px;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
-
-.channel:hover {
-    border-color: #c3d5e7;
-    box-shadow: 0 8px 20px rgba(18, 40, 63, 0.08);
-    transform: translateY(-1px);
-}
-
-.channelIcon {
-    width: 42px;
-    height: 42px;
-    border: 1px solid var(--line);
-    border-radius: 11px;
-    background: var(--card);
-    display: grid;
-    place-items: center;
-}
-
-.channelIcon svg {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: var(--blue);
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-
-.channelBody small {
-    display: block;
-    font-size: 9.5px;
-    font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--faint);
-    margin-bottom: 3px;
-}
-
-.channelBody b {
-    font-size: 13.5px;
-    font-weight: 500;
-    color: var(--navy);
-    letter-spacing: 0.01em;
-}
-
-.channel .chev svg {
-    width: 15px;
-    height: 15px;
-    fill: none;
-    stroke: #9fb2c4;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    transition: stroke 0.2s ease, transform 0.2s ease;
-}
-
-.channel:hover .chev svg {
-    stroke: var(--blue);
-    transform: translate(2px, -2px);
 }
 
 /* ---------------- motion ---------------- */
@@ -1091,6 +921,11 @@
         grid-template-columns: repeat(3, 1fr);
     }
 
+    .cardIcon svg {
+        width: 88px;
+        height: auto;
+    }
+
     .stepGrid,
     .timeline {
         grid-template-columns: repeat(2, 1fr);
@@ -1123,16 +958,6 @@
 
     .heroBodyMain {
         max-width: 100%;
-    }
-
-    .heroStripGrid {
-        grid-template-columns: repeat(2, 1fr);
-        row-gap: 24px;
-    }
-
-    .heroStat:nth-child(3) {
-        border-left: 0;
-        padding-left: 0;
     }
 
     .sectionHead {
@@ -1218,24 +1043,6 @@
         margin-bottom: 24px;
     }
 
-    .heroStripGrid {
-        grid-template-columns: 1fr;
-        row-gap: 0;
-        padding-top: 20px;
-        padding-bottom: 22px;
-    }
-
-    .heroStat {
-        padding: 13px 0 0;
-        border-left: 0;
-        border-top: 1px solid var(--line);
-    }
-
-    .heroStat:first-child {
-        padding-top: 0;
-        border-top: 0;
-    }
-
     .capGrid,
     .sourceGrid,
     .stepGrid,
@@ -1245,29 +1052,528 @@
     }
 
     .card {
-        padding: 20px;
+        display: grid;
+        grid-template-columns: 64px 1fr;
+        column-gap: 14px;
+        padding: 18px;
     }
 
     .cardTop {
-        margin-bottom: 16px;
+        margin: 0;
+        grid-row: 1 / span 2;
+        align-self: start;
+    }
+
+    .cardIcon svg {
+        width: 64px;
+        height: auto;
+    }
+
+    .card h3,
+    .card p,
+    .cardList {
+        grid-column: 2;
+    }
+
+    .card h3 {
+        margin-top: 2px;
+        margin-bottom: 6px;
     }
 
     .contactPanel {
         padding: 24px;
     }
+}
 
-    .channel {
-        grid-template-columns: 38px 1fr 16px;
-        padding: 12px;
+/* ==========================================================================
+   Reference alignment — oceania-sourcing.com homepage
+   navy #002D62 · orange #FF671F · ink #172632 · body #697B8C
+   ========================================================================== */
+.page {
+    --navy: #172632;
+    --navy-solid: #002d62;
+    --btn: #002d62;
+    --btn-hover: #001f45;
+    --blue: #002d62;
+    --accent: #ff8a4c;
+    --text: #3f4f5e;
+    --muted: #697b8c;
+    --faint: #8798a8;
+    --line: #dbe2e9;
+    --line-soft: #e9eff5;
+    --panel: #f3f6fa;
+    --card: #f6f8fb;
+    /* project container: max-w-screen-2xl + px-7.5 */
+    --container: 1610px;
+    --pad: 30px;
+    --header-h: 92px;
+}
+
+/* hero — centred, oversized headline */
+.hero {
+    background: #fff;
+    text-align: center;
+    padding: 36px 0 64px;
+}
+
+.hero::before,
+.hero::after {
+    display: none;
+}
+
+.heroInner {
+    display: block;
+    padding-bottom: 24px;
+}
+
+.page h1 {
+    font-size: clamp(32px, 6.3vw, 92px);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: var(--navy-solid);
+    margin: 12px auto 18px;
+    max-width: 1040px;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.hero .eyebrow {
+    justify-content: center;
+}
+
+.heroBody {
+    display: block;
+    max-width: 100%;
+    margin: 26px auto 0;
+}
+
+.heroBodyMain {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.heroLead {
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--muted);
+    max-width: 600px;
+    margin: 0 auto 24px;
+    text-wrap: pretty;
+}
+
+.heroSub {
+    margin: 22px auto 0;
+    max-width: 560px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--faint);
+    text-wrap: pretty;
+}
+
+.actions {
+    justify-content: center;
+}
+
+/* buttons — 28px pill, orange primary */
+.btn {
+    border-radius: 28px;
+    padding: 15px 26px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.btnPrimary,
+.page .btnPrimary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+.btnPrimary:hover {
+    background: #f25c14;
+    border-color: #f25c14;
+}
+
+/* 联系区主按钮：与站点登录按钮一致（蓝底白字） */
+.contactPanel .btnPrimary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.contactPanel .btnPrimary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.btnGhost,
+.page .btnGhost {
+    background: #fff;
+    border-color: #a1afbc;
+    color: var(--navy-solid);
+}
+
+.btnGhost:hover {
+    border-color: var(--navy-solid);
+}
+
+/* one screen per block — native CSS scroll snap */
+:global(html) {
+    scroll-snap-type: y proximity;
+    /* matches the sticky header height, so a section lands right under it */
+    scroll-padding-top: 92px;
+}
+
+.hero,
+.section,
+.contactSection {
+    min-height: calc(100vh - var(--header-h));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+}
+
+/* flex items must stay full-width so the container keeps the project width */
+.hero > .container,
+.section > .container,
+.contactSection > .container {
+    width: 100%;
+}
+
+/* sections */
+.section {
+    padding: 76px 0;
+    border-top: 0;
+}
+
+.sectionTitle {
+    font-size: clamp(26px, 3vw, 43px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+    text-wrap: balance;
+}
+
+/* section head — stacked: eyebrow, title, then lead paragraph underneath */
+.sectionHead {
+    display: block;
+    margin-bottom: 38px;
+}
+
+.sectionHead .side {
+    max-width: 780px;
+    margin-top: 14px;
+    padding-bottom: 0;
+    justify-self: start;
+}
+
+.eyebrow::before {
+    display: none;
+}
+
+.sectionTitle em {
+    color: var(--navy-solid);
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--faint);
+}
+
+.side p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* cards */
+.card {
+    background: var(--panel);
+    border: 1px solid #e0e7ee;
+    border-radius: 16px;
+}
+
+.card:hover {
+    background: #eef3f9;
+    box-shadow: none;
+}
+
+.cardIcon svg {
+    width: 116px;
+    height: auto;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: var(--navy);
+}
+
+/* 01 — navy statement */
+.sectionNavy {
+    background: var(--navy-solid);
+    border-top: 4px solid var(--accent);
+    padding: 78px 0;
+    color: #fff;
+}
+
+.sectionNavy .sectionTitle,
+.sectionNavy .sectionTitle em {
+    color: #fff;
+}
+
+.sectionNavy .eyebrow {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.sectionNavy .side p {
+    color: rgba(255, 255, 255, 0.76);
+}
+
+.sectionNavy .capGrid {
+    gap: 34px;
+}
+
+.sectionNavy .card {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 0;
+    padding: 22px 0 0;
+}
+
+.sectionNavy .card:hover {
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+}
+
+.sectionNavy .cardTop {
+    display: none;
+}
+
+.sectionNavy .card h3 {
+    color: #fff;
+    font-size: 17px;
+}
+
+.sectionNavy .card p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 14px;
+}
+
+/* 03 — grey process band */
+.sectionPanel {
+    background: #f1f5f9;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.sectionPanel .card {
+    background: #fff;
+    border-color: #d9e2ea;
+    padding: 34px 22px 24px;
+}
+
+.sectionPanel .cardIcon svg {
+    width: 92px;
+    height: auto;
+}
+
+/* 04 — story cards */
+.milestone {
+    background: var(--card);
+    border: 0;
+    border-left: 1px solid #d9e2eb;
+    border-radius: 13px;
+    padding: 22px 22px 26px;
+}
+
+.milestone:hover {
+    background: #f0f4f9;
+    box-shadow: none;
+}
+
+.milestone:first-child {
+    border-top: 0;
+}
+
+.year {
+    color: var(--navy-solid);
+}
+
+/* 05 — clients band: compact, wide map so the RFQ block peeks in below */
+.sectionSky {
+    background: #edf4fc;
+    border-top: 1px solid #cfddeb;
+    border-bottom: 1px solid #cfddeb;
+    min-height: 0;
+    padding: 44px 0 36px;
+}
+
+.sectionSky .sectionHead {
+    margin-bottom: 20px;
+}
+
+.sectionSky .sectionHead .side {
+    max-width: 720px;
+}
+
+.sectionSky .mapFrame {
+    max-width: 940px;
+    padding: 14px;
+}
+
+.sectionSky .mapLegend {
+    margin-top: 14px;
+}
+
+.sectionSky .mapFoot {
+    margin-top: 8px;
+}
+
+/* 06 — navy contact: content starts at the top edge so it shows while the map band is on screen */
+.contactSection {
+    background: var(--navy-solid);
+    border-top: 4px solid var(--accent);
+    min-height: 0;
+    justify-content: flex-start;
+    padding: 60px 0 76px;
+    color: #fff;
+}
+
+.contactPanel {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+}
+
+.contactCopy h2 {
+    color: #fff;
+    font-size: clamp(28px, 3.4vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.contactCopy h2 em {
+    color: #fff;
+}
+
+.contactCopy .eyebrow {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.contactCopy .lede {
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 15px;
+}
+
+.contactNote {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.contactActions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.contactNote {
+    max-width: 320px;
+    font-size: 12.5px;
+}
+
+/* responsive */
+@media (max-width: 1100px) {
+    .cardIcon svg {
+        width: 88px;
+        height: auto;
     }
 
-    .channelIcon {
-        width: 38px;
-        height: 38px;
+    .sectionNavy .capGrid {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 960px) {
+    /* snap off on touch layouts so long sections are not forced to cut */
+    :global(html) {
+        scroll-snap-type: none;
     }
 
-    .channelBody b {
-        font-size: 12.5px;
-        word-break: break-all;
+    .hero,
+    .section,
+    .contactSection {
+        min-height: 0;
+        display: block;
+    }
+
+    .section,
+    .sectionNavy {
+        padding: 60px 0;
+    }
+
+    .contactSection {
+        padding: 72px 0;
+    }
+
+    .sectionNavy .capGrid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .sectionNavy .card {
+        padding-top: 18px;
+    }
+
+    .sectionPanel .card {
+        padding: 26px 18px 20px;
+    }
+}
+
+@media (max-width: 720px) {
+    .sourceGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stepGrid,
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .cardIcon svg {
+        width: 76px;
+        height: auto;
+    }
+
+    .sectionPanel .cardIcon svg {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+@media (max-width: 560px) {
+    .page h1 {
+        font-size: clamp(29px, 8.6vw, 38px);
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .sourceGrid,
+    .capGrid {
+        grid-template-columns: 1fr;
     }
 }

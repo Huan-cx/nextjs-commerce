@@ -3,29 +3,24 @@
 import {useMemo, useState} from "react";
 import clsx from "clsx";
 import {
-  type ClientLocation,
-  FLAGS,
-  GRATICULE_LINES,
-  HUB_X,
-  HUB_Y,
-  ISLAND_DOTS,
-  LAND_PATHS,
-  MAP_HEIGHT,
-  MAP_WIDTH,
-  PINS,
-  type Region,
-  ROUTES,
+    type ClientLocation,
+    FLAGS,
+    GRATICULE_LINES,
+    HUB_X,
+    HUB_Y,
+    ISLAND_DOTS,
+    LAND_PATHS,
+    MAP_VIEW_H,
+    MAP_VIEW_Y,
+    MAP_WIDTH,
+    PINS,
+    ROUTES,
 } from "./mapData";
 import styles from "./AboutUs.module.css";
 
 export type MapLocation = ClientLocation & { name: string; country: string };
 
 export type MapLabels = {
-    all: string;
-    pacific: string;
-    europe: string;
-    africa: string;
-    middleEast: string;
     hub: string;
     ariaWorld: string;
     ariaShow: string;
@@ -40,8 +35,6 @@ type Props = {
     labels: MapLabels;
 };
 
-type Filter = "all" | Region;
-
 /** Label side and vertical nudge per market, so clustered European pins fan out. */
 const PLACEMENT: Record<number, { side: "left" | "right"; dy: number }> = {
     1: {side: "right", dy: 0},
@@ -50,60 +43,26 @@ const PLACEMENT: Record<number, { side: "left" | "right"; dy: number }> = {
     4: {side: "left", dy: -18},
     5: {side: "right", dy: 26},
     6: {side: "right", dy: -2},
-    7: {side: "right", dy: -46},
+    7: {side: "right", dy: -26},
     8: {side: "right", dy: 0},
     9: {side: "left", dy: -6},
     10: {side: "left", dy: 18},
 };
 
-const FILTERS: {
-    key: Filter;
-    labelKey: keyof Pick<MapLabels, "all" | "pacific" | "europe" | "africa" | "middleEast">;
-}[] = [
-    {key: "all", labelKey: "all"},
-    {key: "pacific", labelKey: "pacific"},
-    {key: "europe", labelKey: "europe"},
-    {key: "africa", labelKey: "africa"},
-    {key: "middle-east", labelKey: "middleEast"},
-];
-
 export default function ClientMap({locations, labels}: Props) {
-    const [filter, setFilter] = useState<Filter>("all");
     const [activeId, setActiveId] = useState<number | null>(null);
 
     const byId = useMemo(() => new Map(locations.map((location) => [location.id, location])), [locations]);
-    const isDimmed = (region: Region) => filter !== "all" && region !== filter;
 
     const select = (id: number | null) => setActiveId(id);
 
     return (
         <>
-            <div
-                className={clsx(styles.chips, styles.reveal)}
-                data-reveal
-                data-delay="2"
-                role="group"
-                aria-label={labels.all}
-            >
-                {FILTERS.map(({key, labelKey}) => (
-                    <button
-                        key={key}
-                        type="button"
-                        className={clsx(styles.chip, filter === key && styles.isActive)}
-                        onClick={() => setFilter(key)}
-                        aria-pressed={filter === key}
-                    >
-                        {labels[labelKey]}
-                        {key === "all" && <span style={{opacity: 0.5}}> {locations.length}</span>}
-                    </button>
-                ))}
-            </div>
-
             <div className={clsx(styles.mapFrame, styles.reveal)} data-reveal>
                 <div className={styles.mapCanvas}>
                     <svg
                         className={styles.world}
-                        viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
+                        viewBox={`0 ${MAP_VIEW_Y} ${MAP_WIDTH} ${MAP_VIEW_H}`}
                         role="img"
                         aria-label={labels.ariaWorld}
                     >
@@ -117,11 +76,7 @@ export default function ClientMap({locations, labels}: Props) {
                             <circle key={`i-${i}`} cx={dot.x} cy={dot.y} r={dot.r} fill="#c9d7e6"/>
                         ))}
                         {ROUTES.map((route) => (
-                            <path
-                                key={`r-${route.id}`}
-                                className={clsx(styles.route, isDimmed(route.region) && styles.isDim)}
-                                d={route.d}
-                            />
+                            <path key={`r-${route.id}`} className={styles.route} d={route.d}/>
                         ))}
                         <circle cx={HUB_X} cy={HUB_Y} r="7" fill="none" stroke="#c4d5e6" strokeWidth={1}/>
                         <circle className={styles.hub} cx={HUB_X} cy={HUB_Y} r="3.2"/>
@@ -137,11 +92,7 @@ export default function ClientMap({locations, labels}: Props) {
                                 <button
                                     key={pin.id}
                                     type="button"
-                                    className={clsx(
-                                        styles.pinLabel,
-                                        activeId === pin.id && styles.isActive,
-                                        isDimmed(pin.region) && styles.isDim,
-                                    )}
+                                    className={clsx(styles.pinLabel, activeId === pin.id && styles.isActive)}
                                     style={{
                                         left: pin.left,
                                         top: pin.top,
@@ -166,7 +117,10 @@ export default function ClientMap({locations, labels}: Props) {
                         })}
                         <span
                             className={styles.hubTag}
-                            style={{left: `${(HUB_X / 10).toFixed(2)}%`, top: `${(HUB_Y / 5).toFixed(2)}%`}}
+                            style={{
+                                left: `${((HUB_X / MAP_WIDTH) * 100).toFixed(2)}%`,
+                                top: `${(((HUB_Y - MAP_VIEW_Y) / MAP_VIEW_H) * 100).toFixed(2)}%`,
+                            }}
                         >
               {labels.hub}
             </span>

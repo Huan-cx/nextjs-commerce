@@ -7,7 +7,7 @@
     "hero": {
       "eyebrow": "A brand of Oceania Sourcing",
       "title": "Sourcing from China, made easier for <em>island businesses</em>.",
-      "lead": "We help island businesses source the products and materials they need from China — from supplier selection and production checks to shipment consolidation and international delivery coordination. Small, mixed and one-off orders are welcome.",
+      "lead": "We help island businesses source the products and materials they need from China — from supplier selection and production checks to shipment consolidation and international delivery coordination. ",
       "leadSecondary": "Our connection with French Polynesia shapes how we work. We understand that distance, freight costs, and the complexity of island deliveries can make purchasing difficult.",
       "ctaPrimary": "Tell us what you need",
       "ctaSecondary": "How we work",
@@ -126,19 +126,9 @@
       }
     },
     "clients": {
-      "eyebrow": "04 — Client markets",
+      "eyebrow": "05 — Client markets",
       "title": "Where our <em>clients</em> are.",
-      "lede": "Pacific islands, Europe, Africa and the Middle East. Select a market to locate it on the map.",
-      "filters": {
-        "all": "All markets",
-        "pacific": "Pacific islands",
-        "europe": "Europe",
-        "africa": "Africa",
-        "middleEast": "Middle East"
-      },
-      "europeDetail": "Europe detail",
-      "pacificDetail": "Pacific detail",
-      "enlarged": "enlarged",
+      "lede": "Pacific islands, Europe, Africa and the Middle East. Very different markets, served by one sourcing channel from Shenzhen.",
       "hub": "Shenzhen",
       "ariaWorld": "World map of client markets",
       "ariaShow": "Show {name}, {country}",
@@ -190,7 +180,7 @@
       }
     },
     "story": {
-      "eyebrow": "05 — Our story",
+      "eyebrow": "04 — Our story",
       "title": "Roots in French Polynesia since <em>1971</em>.",
       "lede": "Our founder, Jean Pierre Baccino, established his roots in French Polynesia in 1971, when he settled in Pirae. His work in construction project management and property development included the O'viri housing development in Arue, the Punaruu sports complex, and the Heimiti building in Outumaoro.",
       "imageAlt": "Archival view of the Tahiti coastline with a traditional beach house",
@@ -232,12 +222,22 @@
       "eyebrow": "06 — Start a conversation",
       "title": "Tell us what you need to <em>source</em>.",
       "lede": "Share your product needs and delivery destination with our Shenzhen sourcing team.",
-      "cta": "Start an inquiry",
+      "cta": "Contact Us",
       "ctaNote": "A short brief is enough to start. Tell us what you are building.",
       "emailLabel": "Email",
       "whatsappLabel": "WhatsApp / Messenger",
       "phoneLabel": "Phone and WeChat"
     }
+  },
+  "contact": {
+    "eyebrow": "Contact us",
+    "title": "Tell us what you need to source.",
+    "subtitle": "Share your product requirements and delivery destination with our Shenzhen sourcing team.",
+    "cta": "Contact Us",
+    "ctaNote": "A short brief is enough to get started. We reply within 24 hours.",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp / Messenger",
+    "phoneLabel": "Phone & WeChat"
   },
   "cookie": {
     "title": "We use cookies",
@@ -761,10 +761,9 @@
     "sortPlaceholder": "Select a Sort Order"
   },
   "footer": {
-    "emailPlaceholder": "Email Address",
-    "newsletter": "Newsletter",
-    "newsletterDescription": "Subscribe to our newsletter for exclusive offers!",
-    "subscribe": "Subscribe"
+    "menuColumn1": "Company",
+    "menuColumn2": "Support",
+    "menuColumn3": "More"
   },
   "forgetPassword": {
     "backToSignIn": "Back to sign in?",
@@ -828,6 +827,7 @@
     "wholesale": "Request Quote",
     "projects": "Projects",
     "aboutUs": "About Us",
+    "contactUs": "Contact Us",
     "selectCategory": "Select a category to view products",
     "bulkPurchase": "Bulk Engineering Purchase",
     "bulkQuote": "Bulk Engineering Quote",

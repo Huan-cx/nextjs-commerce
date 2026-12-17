@@ -19,7 +19,7 @@ export default function EcommerceTemplate({
         ].map((item, index) => (
             <li key={index}>
               <a
-                  className="text-nowrap relative text-neutral-500 before:absolute before:bottom-0 before:left-0 before:h-px before:w-0 before:bg-current before:transition-all before:duration-300 before:content-[''] hover:text-black hover:before:w-full dark:text-neutral-400 dark:hover:text-neutral-300 text-sm"
+                  className="text-nowrap relative font-medium text-neutral-700 before:absolute before:bottom-0 before:left-0 before:h-px before:w-0 before:bg-current before:transition-all before:duration-300 before:content-[''] hover:text-black hover:before:w-full dark:text-neutral-300 dark:hover:text-white text-sm"
                   href={item.slug}
               >
                 {item.name}

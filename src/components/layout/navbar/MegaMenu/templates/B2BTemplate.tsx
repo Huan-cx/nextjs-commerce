@@ -111,7 +111,7 @@ export default function B2BTemplate({
                                         <li key={thirdCat.id}>
                                           <Link
                                               href={thirdCat.slug ? `/category/${thirdCat.slug}` : '#'}
-                                              className="text-xs text-neutral-500 hover:text-black dark:text-neutral-400 dark:hover:text-neutral-300 block py-1"
+                                              className="text-sm font-medium text-neutral-600 hover:text-black dark:text-neutral-300 dark:hover:text-white block py-1"
                                           >
                                             {thirdCat.name}
                                           </Link>
@@ -132,7 +132,7 @@ export default function B2BTemplate({
                 {/* 右侧边栏：B2B 服务 */}
                 <div className="w-64 bg-slate-50 border-l border-neutral-200 p-6 flex flex-col justify-between">
                   <div className="space-y-4">
-                    <h5 className="text-xs font-bold text-neutral-400 dark:text-neutral-500 tracking-wider uppercase">{t('bulkPurchase')}</h5>
+                      <h5 className="text-xs font-semibold text-neutral-500 dark:text-neutral-400 tracking-wider uppercase">{t('bulkPurchase')}</h5>
 
                     <div className="bg-blue-600 rounded-xl p-4 text-white shadow-md">
                       <h6 className="text-xs font-bold mb-1">{t('bulkQuote')}</h6>
@@ -164,7 +164,7 @@ export default function B2BTemplate({
                   </div>
 
                   <div
-                      className="text-[11px] text-neutral-400 dark:text-neutral-500 text-center border-t border-neutral-200 dark:border-neutral-700 pt-3">
+                      className="text-xs text-neutral-500 dark:text-neutral-400 text-center border-t border-neutral-200 dark:border-neutral-700 pt-3">
                     {t('hotline')}
                   </div>
                 </div>

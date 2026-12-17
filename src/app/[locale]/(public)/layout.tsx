@@ -8,9 +8,9 @@ export default async function RootLayout({
   children: ReactNode;
 }) {
   return (
-      <main>
+      <main className="flex min-h-[calc(100vh-4rem)] flex-col lg:min-h-screen">
         <Navbar/>
-        <div className="mx-auto min-h-[calc(100vh-580px)] w-full">
+          <div className="mx-auto w-full flex-1">
           {children}
         </div>
         <Footer/>

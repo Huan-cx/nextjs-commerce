@@ -3,6 +3,7 @@ import {getTranslations} from "next-intl/server";
 import Link from "@/components/common/Link";
 import {generateMetadataForPage} from "@/utils/helper";
 import ClientMap from "./ClientMap";
+import ContactChannels from "@/components/common/contact/ContactChannels";
 import CardIcon from "./cardIcons";
 import ArchiveFigure from "./ArchiveFigure";
 import ScrollReveal from "./ScrollReveal";
@@ -41,11 +42,6 @@ export default async function AboutUsPage({params}: Props) {
     }));
 
     const mapLabels = {
-        all: t("clients.filters.all"),
-        pacific: t("clients.filters.pacific"),
-        europe: t("clients.filters.europe"),
-        africa: t("clients.filters.africa"),
-        middleEast: t("clients.filters.middleEast"),
         hub: t("clients.hub"),
         ariaWorld: t("clients.ariaWorld"),
         ariaShow: t.raw("clients.ariaShow") as string,
@@ -85,32 +81,10 @@ export default async function AboutUsPage({params}: Props) {
                     </div>
                 </div>
 
-                <div className={styles.heroStrip}>
-                    <div className={`${styles.container} ${styles.heroStripGrid}`}>
-                        <div className={styles.heroStat}>
-                            <small>{t("hero.stats.roots.label")}</small>
-                            <strong>
-                                {t("hero.stats.roots.year")} {t("hero.stats.roots.value")}
-                            </strong>
-                        </div>
-                        <div className={styles.heroStat}>
-                            <small>{t("hero.stats.office.label")}</small>
-                            <strong>{t("hero.stats.office.value")}</strong>
-                        </div>
-                        <div className={styles.heroStat}>
-                            <small>{t("hero.stats.categories.label")}</small>
-                            <strong>{t("hero.stats.categories.value")}</strong>
-                        </div>
-                        <div className={styles.heroStat}>
-                            <small>{t("hero.stats.markets.label")}</small>
-                            <strong>{t("hero.stats.markets.value")}</strong>
-                        </div>
-                    </div>
-                </div>
             </section>
 
             {/* ============ 01 — WHAT WE DO ============ */}
-            <section className={styles.section} id="partner">
+            <section className={`${styles.section} ${styles.sectionNavy}`} id="partner">
                 <div className={styles.container}>
                     <div className={styles.sectionHead}>
                         <div>
@@ -130,7 +104,6 @@ export default async function AboutUsPage({params}: Props) {
                     <div className={styles.capGrid}>
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal>
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>01</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="supplier"/>
                 </span>
@@ -141,7 +114,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="1">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>02</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="production"/>
                 </span>
@@ -152,7 +124,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="2">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>03</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="shipment"/>
                 </span>
@@ -184,7 +155,6 @@ export default async function AboutUsPage({params}: Props) {
                     <div className={styles.sourceGrid}>
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal>
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>01</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="furniture"/>
                 </span>
@@ -195,7 +165,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="1">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>02</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="construction"/>
                 </span>
@@ -206,7 +175,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="2">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>03</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="led"/>
                 </span>
@@ -217,7 +185,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="2">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>04</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="casino"/>
                 </span>
@@ -228,7 +195,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="3">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>05</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="robotics"/>
                 </span>
@@ -241,7 +207,7 @@ export default async function AboutUsPage({params}: Props) {
             </section>
 
             {/* ============ 03 — HOW WE WORK ============ */}
-            <section className={styles.section} id="process">
+            <section className={`${styles.section} ${styles.sectionPanel}`} id="process">
                 <div className={styles.container}>
                     <div className={styles.sectionHead}>
                         <div>
@@ -260,7 +226,6 @@ export default async function AboutUsPage({params}: Props) {
                     <div className={styles.stepGrid}>
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal>
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>01</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="understand"/>
                 </span>
@@ -274,7 +239,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="1">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>02</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="source"/>
                 </span>
@@ -288,7 +252,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="2">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>03</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="verify"/>
                 </span>
@@ -302,7 +265,6 @@ export default async function AboutUsPage({params}: Props) {
 
                         <div className={`${styles.card} ${styles.reveal}`} data-reveal data-delay="3">
                             <div className={styles.cardTop}>
-                                <span className={styles.cardIdx}>04</span>
                                 <span className={styles.cardIcon}>
                   <CardIcon name="deliver"/>
                 </span>
@@ -325,28 +287,7 @@ export default async function AboutUsPage({params}: Props) {
                 </div>
             </section>
 
-            {/* ============ 04 — CLIENT MARKETS ============ */}
-            <section className={styles.section} id="clients">
-                <div className={styles.container}>
-                    <div className={styles.sectionHead}>
-                        <div>
-                            <p className={`${styles.eyebrow} ${styles.reveal}`} data-reveal>
-                                {t("clients.eyebrow")}
-                            </p>
-                            <h2 className={`${styles.sectionTitle} ${styles.reveal}`} data-reveal data-delay="1">
-                                {t.rich("clients.title", {em})}
-                            </h2>
-                        </div>
-                        <div className={`${styles.side} ${styles.reveal}`} data-reveal data-delay="2">
-                            <p>{t("clients.lede")}</p>
-                        </div>
-                    </div>
-
-                    <ClientMap locations={mapLocations} labels={mapLabels}/>
-                </div>
-            </section>
-
-            {/* ============ 05 — OUR STORY ============ */}
+            {/* ============ 04 — OUR STORY ============ */}
             <section className={styles.section} id="story">
                 <div className={styles.container}>
                     <div className={styles.sectionHead}>
@@ -410,6 +351,27 @@ export default async function AboutUsPage({params}: Props) {
                 </div>
             </section>
 
+            {/* ============ 05 — CLIENT MARKETS ============ */}
+            <section className={`${styles.section} ${styles.sectionSky}`} id="clients">
+                <div className={styles.container}>
+                    <div className={styles.sectionHead}>
+                        <div>
+                            <p className={`${styles.eyebrow} ${styles.reveal}`} data-reveal>
+                                {t("clients.eyebrow")}
+                            </p>
+                            <h2 className={`${styles.sectionTitle} ${styles.reveal}`} data-reveal data-delay="1">
+                                {t.rich("clients.title", {em})}
+                            </h2>
+                        </div>
+                        <div className={`${styles.side} ${styles.reveal}`} data-reveal data-delay="2">
+                            <p>{t("clients.lede")}</p>
+                        </div>
+                    </div>
+
+                    <ClientMap locations={mapLocations} labels={mapLabels}/>
+                </div>
+            </section>
+
             {/* ============ 06 — CONTACT ============ */}
             <section className={`${styles.section} ${styles.contactSection}`} id="contact">
                 <div className={styles.container}>
@@ -430,66 +392,13 @@ export default async function AboutUsPage({params}: Props) {
                             </div>
                         </div>
 
-                        <div className={styles.channels}>
-                            <a className={styles.channel} href="mailto:support@oceania-sourcing.com">
-                <span className={styles.channelIcon}>
-                  <svg viewBox="0 0 24 24">
-                    <rect x="3" y="5.5" width="18" height="13" rx="2"/>
-                    <path d="M3.5 7l8.5 6 8.5-6"/>
-                  </svg>
-                </span>
-                                <span className={styles.channelBody}>
-                  <small>{t("contact.emailLabel")}</small>
-                  <b>support@oceania-sourcing.com</b>
-                </span>
-                                <span className={styles.chev}>
-                  <svg viewBox="0 0 24 24">
-                    <path d="M7 17L17 7M8 7h9v9" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                            </a>
-
-                            <a
-                                className={styles.channel}
-                                href="https://wa.me/68987087317"
-                                target="_blank"
-                                rel="noopener"
-                            >
-                <span className={styles.channelIcon}>
-                  <svg viewBox="0 0 24 24">
-                    <path d="M20.5 11.7a8.4 8.4 0 0 1-12.5 7.4L3.5 20.5l1.4-4.4a8.4 8.4 0 1 1 15.6-4.4z"/>
-                    <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/>
-                  </svg>
-                </span>
-                                <span className={styles.channelBody}>
-                  <small>{t("contact.whatsappLabel")}</small>
-                  <b>+689 87087317</b>
-                </span>
-                                <span className={styles.chev}>
-                  <svg viewBox="0 0 24 24">
-                    <path d="M7 17L17 7M8 7h9v9" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                            </a>
-
-                            <a className={styles.channel} href="tel:+8615920156424">
-                <span className={styles.channelIcon}>
-                  <svg viewBox="0 0 24 24">
-                    <path
-                        d="M6.5 3.5h3l1.8 4.4-2.1 1.5a11.5 11.5 0 0 0 5.4 5.4l1.5-2.1 4.4 1.8v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/>
-                  </svg>
-                </span>
-                                <span className={styles.channelBody}>
-                  <small>{t("contact.phoneLabel")}</small>
-                  <b>+86 159 2015 6424</b>
-                </span>
-                                <span className={styles.chev}>
-                  <svg viewBox="0 0 24 24">
-                    <path d="M7 17L17 7M8 7h9v9" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                            </a>
-                        </div>
+                        <ContactChannels
+                            labels={{
+                                email: t("contact.emailLabel"),
+                                whatsapp: t("contact.whatsappLabel"),
+                                phone: t("contact.phoneLabel"),
+                            }}
+                        />
                     </div>
                 </div>
             </section>

@@ -15,7 +15,7 @@ export default function SimpleTemplate({categories}: SimpleTemplateProps) {
             <li key={index}>
               <a
                   href={item.slug}
-                  className="text-neutral-500 hover:text-black dark:text-neutral-400 dark:hover:text-neutral-300"
+                  className="font-medium text-neutral-700 hover:text-black dark:text-neutral-300 dark:hover:text-white"
               >
                 {item.name}
               </a>

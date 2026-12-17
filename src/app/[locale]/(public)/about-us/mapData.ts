@@ -1,6 +1,10 @@
 export const MAP_WIDTH = 1000;
 export const MAP_HEIGHT = 500;
 
+/* Vertical crop of the world canvas: trims empty polar ocean so the band stays wide and short. */
+export const MAP_VIEW_Y = 40;
+export const MAP_VIEW_H = 376;
+
 export type Region = "pacific" | "europe" | "africa" | "middle-east";
 export type FlagKey = "pf" | "cl" | "fr" | "ch" | "be" | "cg" | "ci" | "ae";
 
@@ -165,8 +169,8 @@ export const PINS = CLIENT_LOCATIONS.map((loc) => {
         ...loc,
         x,
         y,
-        left: `${(x / 10).toFixed(2)}%`,
-        top: `${(y / 5).toFixed(2)}%`,
+        left: `${((x / MAP_WIDTH) * 100).toFixed(2)}%`,
+        top: `${(((y - MAP_VIEW_Y) / MAP_VIEW_H) * 100).toFixed(2)}%`,
     };
 });
 
@@ -180,9 +184,3 @@ export const FLAGS: Record<FlagKey, string> = {
     ci: `<svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#f77f00"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#009e60"/></svg>`,
     ae: `<svg viewBox="0 0 30 20"><rect width="30" height="6.7" fill="#00732f"/><rect y="6.7" width="30" height="6.6" fill="#fff"/><rect y="13.3" width="30" height="6.7" fill="#111"/><rect width="8" height="20" fill="#ff0000"/></svg>`,
 };
-
-/* Inset maps reuse the world geometry, cropped by viewBox. */
-export const EUROPE_VIEWBOX = "471 90 82 64";
-export const PACIFIC_VIEWBOX = "64 232 164 106";
-export const EUROPE_PIN_IDS = [4, 5, 6, 7];
-export const PACIFIC_PIN_IDS = [1, 2, 3];

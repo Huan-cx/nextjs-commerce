@@ -7,7 +7,7 @@
     "hero": {
       "eyebrow": "Une marque d'Oceania Sourcing",
       "title": "Le sourcing en Chine, simplifié pour les <em>entreprises insulaires</em>.",
-      "lead": "Nous aidons les entreprises insulaires à sourcer en Chine les produits et matériaux dont elles ont besoin — de la sélection des fournisseurs et des contrôles de production au groupage des expéditions et à la coordination du transport international. Les petites commandes, les lots mixtes et les commandes ponctuelles sont les bienvenus.",
+      "lead": "Nous aidons les entreprises insulaires à sourcer en Chine les produits et matériaux dont elles ont besoin — de la sélection des fournisseurs et des contrôles de production au groupage des expéditions et à la coordination du transport international. ",
       "leadSecondary": "Notre lien avec la Polynésie française façonne notre façon de travailler. Nous savons que la distance, les coûts de fret et la complexité des livraisons insulaires peuvent rendre les achats difficiles.",
       "ctaPrimary": "Dites-nous ce qu'il vous faut",
       "ctaSecondary": "Notre méthode",
@@ -126,19 +126,9 @@
       }
     },
     "clients": {
-      "eyebrow": "04 — Marchés clients",
+      "eyebrow": "05 — Marchés clients",
       "title": "Où se trouvent nos <em>clients</em>.",
-      "lede": "Îles du Pacifique, Europe, Afrique et Moyen-Orient. Sélectionnez un marché pour le localiser sur la carte.",
-      "filters": {
-        "all": "Tous les marchés",
-        "pacific": "Îles du Pacifique",
-        "europe": "Europe",
-        "africa": "Afrique",
-        "middleEast": "Moyen-Orient"
-      },
-      "europeDetail": "Détail Europe",
-      "pacificDetail": "Détail Pacifique",
-      "enlarged": "agrandi",
+      "lede": "Îles du Pacifique, Europe, Afrique et Moyen-Orient. Des marchés très différents, desservis par un même canal de sourcing depuis Shenzhen.",
       "hub": "Shenzhen",
       "ariaWorld": "Carte mondiale des marchés clients",
       "ariaShow": "Afficher {name}, {country}",
@@ -190,7 +180,7 @@
       }
     },
     "story": {
-      "eyebrow": "05 — Notre histoire",
+      "eyebrow": "04 — Notre histoire",
       "title": "Des racines en Polynésie française depuis <em>1971</em>.",
       "lede": "Notre fondateur, Jean Pierre Baccino, a posé ses racines en Polynésie française en 1971, en s'installant à Pirae. Son travail dans la gestion de projets de construction et la promotion immobilière comprend le lotissement O'viri à Arue, le complexe sportif de Punaruu et l'immeuble Heimiti à Outumaoro.",
       "imageAlt": "Vue d'archive du littoral de Tahiti avec une maison de plage traditionnelle",
@@ -232,12 +222,22 @@
       "eyebrow": "06 — Engager la conversation",
       "title": "Dites-nous ce que vous devez <em>sourcer</em>.",
       "lede": "Partagez vos besoins produits et votre destination avec notre équipe de sourcing à Shenzhen.",
-      "cta": "Lancer une demande",
+      "cta": "Contactez-nous",
       "ctaNote": "Un court brief suffit pour commencer. Dites-nous ce que vous construisez.",
       "emailLabel": "E-mail",
       "whatsappLabel": "WhatsApp / Messenger",
       "phoneLabel": "Téléphone et WeChat"
     }
+  },
+  "contact": {
+    "eyebrow": "Contactez-nous",
+    "title": "Dites-nous ce que vous devez sourcer.",
+    "subtitle": "Partagez vos besoins produits et votre destination de livraison avec notre équipe sourcing de Shenzhen.",
+    "cta": "Contactez-nous",
+    "ctaNote": "Un simple brief suffit pour commencer. Réponse sous 24 h.",
+    "emailLabel": "E-mail",
+    "whatsappLabel": "WhatsApp / Messenger",
+    "phoneLabel": "Tél. & WeChat"
   },
   "cookie": {
     "title": "Nous utilisons des cookies",
@@ -752,10 +752,9 @@
     "sortPlaceholder": "Sélectionnez un ordre de tri"
   },
   "footer": {
-    "emailPlaceholder": "Adresse Email",
-    "newsletter": "Newsletter",
-    "newsletterDescription": "Abonnez-vous à notre newsletter pour des offres exclusives !",
-    "subscribe": "S'abonner"
+    "menuColumn1": "Entreprise",
+    "menuColumn2": "Assistance",
+    "menuColumn3": "Plus"
   },
   "forgetPassword": {
     "backToSignIn": "Retour à la connexion ?",
@@ -819,6 +818,7 @@
     "wholesale": "Demande de devis",
     "projects": "Projets",
     "aboutUs": "À propos",
+    "contactUs": "Contactez-nous",
     "selectCategory": "Sélectionnez une catégorie pour voir les produits",
     "bulkPurchase": "Achat en gros d'ingénierie",
     "bulkQuote": "Devis en gros d'ingénierie",

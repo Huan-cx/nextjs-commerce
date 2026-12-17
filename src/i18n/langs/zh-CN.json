@@ -7,7 +7,7 @@
     "hero": {
       "eyebrow": "Oceania Sourcing 旗下品牌",
       "title": "从中国采购，让<em>岛屿企业</em>更省心。",
-      "lead": "我们帮助岛屿企业从中国采购所需的产品与材料——从供应商筛选、生产验货，到集货拼柜与国际运输协调。小批量、零散与一次性订单，我们同样欢迎。",
+      "lead": "我们帮助岛屿企业从中国采购所需的产品与材料——从供应商筛选、生产验货，到集货拼柜与国际运输协调。",
       "leadSecondary": "我们与法属波利尼西亚的渊源，塑造了我们的工作方式。我们深知距离、运费以及岛屿配送的复杂性，都会让采购变得棘手。",
       "ctaPrimary": "告诉我们你的需求",
       "ctaSecondary": "了解我们的流程",
@@ -126,19 +126,9 @@
       }
     },
     "clients": {
-      "eyebrow": "04 — 客户市场",
+      "eyebrow": "05 — 客户市场",
       "title": "我们的<em>客户</em>在哪里。",
-      "lede": "太平洋岛屿、欧洲、非洲与中东。选择一个市场，在地图上定位它。",
-      "filters": {
-        "all": "全部市场",
-        "pacific": "太平洋岛屿",
-        "europe": "欧洲",
-        "africa": "非洲",
-        "middleEast": "中东"
-      },
-      "europeDetail": "欧洲详情",
-      "pacificDetail": "太平洋详情",
-      "enlarged": "放大",
+      "lede": "太平洋岛屿、欧洲、非洲与中东。市场各不相同，却共享同一条来自深圳的采购通道。",
       "hub": "深圳",
       "ariaWorld": "客户市场世界地图",
       "ariaShow": "显示 {name}，{country}",
@@ -190,7 +180,7 @@
       }
     },
     "story": {
-      "eyebrow": "05 — 我们的故事",
+      "eyebrow": "04 — 我们的故事",
       "title": "扎根法属波利尼西亚，始于<em>1971</em>。",
       "lede": "我们的创始人 Jean Pierre Baccino 于 1971 年在法属波利尼西亚的 Pirae 定居，从此扎根于此。他在建筑工程管理与房地产开发领域的工作包括 Arue 的 O'viri 住宅项目、Punaruu 体育综合体和 Outumaoro 的 Heimiti 大楼。",
       "imageAlt": "塔希提海岸与传统海滨小屋的档案照片",
@@ -232,12 +222,22 @@
       "eyebrow": "06 — 开始沟通",
       "title": "告诉我们你需要<em>采购</em>什么。",
       "lede": "把产品需求与交付目的地告诉我们深圳的采购团队。",
-      "cta": "发起询价",
+      "cta": "联系我们",
       "ctaNote": "一段简短的说明就足够开始。告诉我们你正在建设什么。",
       "emailLabel": "邮箱",
       "whatsappLabel": "WhatsApp / Messenger",
       "phoneLabel": "电话与微信"
     }
+  },
+  "contact": {
+    "eyebrow": "联系我们",
+    "title": "告诉我们你需要采购什么。",
+    "subtitle": "把产品需求与交付目的地告诉我们深圳的采购团队。",
+    "cta": "联系我们",
+    "ctaNote": "一段简短的说明就足够开始，我们会在 24 小时内回复。",
+    "emailLabel": "邮箱",
+    "whatsappLabel": "WhatsApp / Messenger",
+    "phoneLabel": "电话与微信"
   },
   "cookie": {
     "title": "我们使用 Cookie",
@@ -761,10 +761,9 @@
     "sortPlaceholder": "选择排序方式"
   },
   "footer": {
-    "emailPlaceholder": "邮箱地址",
-    "newsletter": "订阅资讯",
-    "newsletterDescription": "订阅我们的资讯，获取独家优惠！",
-    "subscribe": "订阅"
+    "menuColumn1": "公司",
+    "menuColumn2": "支持",
+    "menuColumn3": "更多"
   },
   "forgetPassword": {
     "backToSignIn": "返回登录？",
@@ -828,6 +827,7 @@
     "wholesale": "需求询价",
     "projects": "工程案例",
     "aboutUs": "关于我们",
+    "contactUs": "联系我们",
     "selectCategory": "选择左侧分类查看详细产品",
     "bulkPurchase": "工程大宗采购",
     "bulkQuote": "大宗工程批量询价",
